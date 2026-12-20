@@ -1,0 +1,38 @@
+{
+ "seed": 20270101,
+ "eligible_pool": 257,
+ "selected": 52,
+ "records_per_site": {
+  "TW04": 5,
+  "TW06": 4,
+  "TW07": 4,
+  "TW08": 4,
+  "TW09": 4,
+  "TW11": 4,
+  "TW12": 15,
+  "TW20": 4,
+  "TW25": 4,
+  "TW26": 4
+ },
+ "site_spread_min_max": [
+  4,
+  15
+ ],
+ "sites_covered": 10,
+ "records_per_reporting_limit": {
+  "1.3": 11,
+  "1.4": 25,
+  "2.7": 4,
+  "6.7": 4,
+  "6.8": 4,
+  "6.9": 4
+ },
+ "reporting_limits_covered": 6,
+ "distinct_analytes": 33,
+ "unique_analyte_limit_pairs": true,
+ "no_phase1_overlap": true,
+ "no_qualifier_flagged": true,
+ "all_censored": true,
+ "all_have_limit": true,
+ "selected_records_sha256": "6f36af2677e7ebc5133b879f9aca28582def8cbc4185523ff3d05c971708dce0"
+}

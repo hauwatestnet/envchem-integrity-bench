@@ -1,0 +1,4002 @@
+[
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "50.0"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "22.0"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "15.0"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "7.7"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "6.4"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "16.0"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "9.5"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "9.3"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "6.4"
+ },
+ {
+  "analyte": "PFBA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBA|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "5.6"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "52.0"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "21.0"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "12.0"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "5.8"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "4.8"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "2.9"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "3.8"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "3.6"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "1.5"
+ },
+ {
+  "analyte": "PFPeA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeA|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "2.5"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "67.0"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "25.0"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "13.0"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "4.1"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "3.0"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "2.9"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "2.3"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "2.8"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "1.3"
+ },
+ {
+  "analyte": "PFHxA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxA|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "2.0"
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHpA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "18.0"
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHpA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "7.4"
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHpA|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "4.6"
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "38.0"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "15.0"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "9.5"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "2.7"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "2.1"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "2.5"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "1.5"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "1.9"
+ },
+ {
+  "analyte": "PFOA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOA|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "1.5"
+ },
+ {
+  "analyte": "PFNA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFNA|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "2.2"
+ },
+ {
+  "analyte": "PFNA",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFNA|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "1.4"
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFUnA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFUnA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTrDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTrDA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFTeDA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFTeDA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "19.0"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "11.0"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "6.8"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "13.0"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "11.0"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "2.2"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "5.0"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "6.5"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "7.1"
+ },
+ {
+  "analyte": "PFBS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFBS|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "3.4"
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "15.0"
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "5.9"
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeS|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "2.6"
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFPeS|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "1.4"
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFPeS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFPeS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "120.0"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "51.0"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "24.0"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "13.0"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "9.0"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "5.3"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "4.3"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "2.8"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHxS|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "2.1"
+ },
+ {
+  "analyte": "PFHxS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHxS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHpS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "4.9"
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFHpS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "1.7"
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFHpS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFHpS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "180.0"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "64.0"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "36.0"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW11",
+  "reporting_limit": null,
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": "10.0"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": "I",
+  "record_id": "PFOS|TW20",
+  "reporting_limit": null,
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": "8.2"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW09",
+  "reporting_limit": null,
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": "3.8"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": "I",
+  "record_id": "PFOS|TW26",
+  "reporting_limit": null,
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": "4.8"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW07",
+  "reporting_limit": null,
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": "4.1"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": "I",
+  "record_id": "PFOS|TW12",
+  "reporting_limit": null,
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": "3.4"
+ },
+ {
+  "analyte": "PFOS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "PFOS|TW25",
+  "reporting_limit": null,
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": "2.7"
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFNS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFNS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFDoS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFDoS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW08",
+  "reporting_limit": "2.7",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW06",
+  "reporting_limit": "2.7",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW04",
+  "reporting_limit": "2.7",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW11",
+  "reporting_limit": "2.7",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW20",
+  "reporting_limit": "2.7",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW09",
+  "reporting_limit": "2.7",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW26",
+  "reporting_limit": "2.7",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW07",
+  "reporting_limit": "2.7",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW12",
+  "reporting_limit": "2.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "4:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "4:2 FTS|TW25",
+  "reporting_limit": "2.7",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW08",
+  "reporting_limit": null,
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": "81.0"
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW06",
+  "reporting_limit": null,
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": "12.0"
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": false,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW04",
+  "reporting_limit": null,
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": "4.2"
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW11",
+  "reporting_limit": "2.7",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW20",
+  "reporting_limit": "2.7",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW09",
+  "reporting_limit": "2.7",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW26",
+  "reporting_limit": "2.7",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW07",
+  "reporting_limit": "2.7",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW12",
+  "reporting_limit": "2.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "6:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "6:2 FTS|TW25",
+  "reporting_limit": "2.7",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": "G",
+  "record_id": "8:2 FTS|TW08",
+  "reporting_limit": "14",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW06",
+  "reporting_limit": "2.7",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW04",
+  "reporting_limit": "2.7",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW11",
+  "reporting_limit": "2.7",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW20",
+  "reporting_limit": "2.7",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW09",
+  "reporting_limit": "2.7",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW26",
+  "reporting_limit": "2.7",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW07",
+  "reporting_limit": "2.7",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW12",
+  "reporting_limit": "2.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "8:2 FTS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "8:2 FTS|TW25",
+  "reporting_limit": "2.7",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFOSA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSAA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSAA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSAA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW08",
+  "reporting_limit": "6.8",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW06",
+  "reporting_limit": "6.8",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW04",
+  "reporting_limit": "6.9",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW11",
+  "reporting_limit": "6.8",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW20",
+  "reporting_limit": "6.8",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW09",
+  "reporting_limit": "6.8",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW26",
+  "reporting_limit": "6.8",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW07",
+  "reporting_limit": "6.8",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW12",
+  "reporting_limit": "6.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NMeFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NMeFOSE|TW25",
+  "reporting_limit": "6.8",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW08",
+  "reporting_limit": "6.8",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW06",
+  "reporting_limit": "6.8",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW04",
+  "reporting_limit": "6.9",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW11",
+  "reporting_limit": "6.8",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW20",
+  "reporting_limit": "6.8",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW09",
+  "reporting_limit": "6.8",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW26",
+  "reporting_limit": "6.8",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW07",
+  "reporting_limit": "6.8",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW12",
+  "reporting_limit": "6.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NEtFOSE",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NEtFOSE|TW25",
+  "reporting_limit": "6.8",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "HFPO-DA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "HFPO-DA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "ADONA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "ADONA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMPA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMPA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFMBA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFMBA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "NFDHA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "NFDHA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "9Cl-PF3ONS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "9Cl-PF3ONS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "11Cl-PF3OUdS",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "11Cl-PF3OUdS|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW08",
+  "reporting_limit": "1.4",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW06",
+  "reporting_limit": "1.4",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW04",
+  "reporting_limit": "1.4",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW11",
+  "reporting_limit": "1.4",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW20",
+  "reporting_limit": "1.4",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW09",
+  "reporting_limit": "1.4",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW26",
+  "reporting_limit": "1.4",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW07",
+  "reporting_limit": "1.4",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW12",
+  "reporting_limit": "1.3",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "PFEESA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "PFEESA|TW25",
+  "reporting_limit": "1.4",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW08",
+  "reporting_limit": "2.7",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW06",
+  "reporting_limit": "2.7",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW04",
+  "reporting_limit": "2.7",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW11",
+  "reporting_limit": "2.7",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW20",
+  "reporting_limit": "2.7",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW09",
+  "reporting_limit": "2.7",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW26",
+  "reporting_limit": "2.7",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW07",
+  "reporting_limit": "2.7",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW12",
+  "reporting_limit": "2.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "3:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "3:3 FTCA|TW25",
+  "reporting_limit": "2.7",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW08",
+  "reporting_limit": "6.8",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW06",
+  "reporting_limit": "6.8",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW04",
+  "reporting_limit": "6.9",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW11",
+  "reporting_limit": "6.8",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW20",
+  "reporting_limit": "6.8",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW09",
+  "reporting_limit": "6.8",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW26",
+  "reporting_limit": "6.8",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW07",
+  "reporting_limit": "6.8",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW12",
+  "reporting_limit": "6.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "5:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "5:3 FTCA|TW25",
+  "reporting_limit": "6.8",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW08",
+  "reporting_limit": "6.8",
+  "site": "TW08",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW06",
+  "reporting_limit": "6.8",
+  "site": "TW06",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW04",
+  "reporting_limit": "6.9",
+  "site": "TW04",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW11",
+  "reporting_limit": "6.8",
+  "site": "TW11",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW20",
+  "reporting_limit": "6.8",
+  "site": "TW20",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW09",
+  "reporting_limit": "6.8",
+  "site": "TW09",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW26",
+  "reporting_limit": "6.8",
+  "site": "TW26",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW07",
+  "reporting_limit": "6.8",
+  "site": "TW07",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW12",
+  "reporting_limit": "6.7",
+  "site": "TW12",
+  "unit": "ng/L",
+  "value": null
+ },
+ {
+  "analyte": "7:3 FTCA",
+  "censored": true,
+  "qualifier": null,
+  "record_id": "7:3 FTCA|TW25",
+  "reporting_limit": "6.8",
+  "site": "TW25",
+  "unit": "ng/L",
+  "value": null
+ }
+]

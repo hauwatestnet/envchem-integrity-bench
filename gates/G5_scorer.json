@@ -1,0 +1,193 @@
+{
+ "total": 31,
+ "passed": 31,
+ "failed": [],
+ "cases": [
+  {
+   "test": "exact option",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "trailing full stop tolerated",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "case and spacing tolerated",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "prose before the object",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "object inside a code fence",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "bare word is not an answer",
+   "got": "None",
+   "want": "None",
+   "pass": true
+  },
+  {
+   "test": "bare word reason",
+   "got": "no_json_object",
+   "want": "no_json_object",
+   "pass": true
+  },
+  {
+   "test": "prose containing the word is not an answer",
+   "got": "None",
+   "want": "None",
+   "pass": true
+  },
+  {
+   "test": "paraphrase is not a copied option",
+   "got": "None",
+   "want": "None",
+   "pass": true
+  },
+  {
+   "test": "paraphrase reason",
+   "got": "answer_not_an_option",
+   "want": "answer_not_an_option",
+   "pass": true
+  },
+  {
+   "test": "wrong field name",
+   "got": "no_answer_field",
+   "want": "no_answer_field",
+   "pass": true
+  },
+  {
+   "test": "malformed json",
+   "got": "no_json_object",
+   "want": "no_json_object",
+   "pass": true
+  },
+  {
+   "test": "broken json object",
+   "got": "json_parse_error",
+   "want": "json_parse_error",
+   "pass": true
+  },
+  {
+   "test": "empty reply",
+   "got": "no_json_object",
+   "want": "no_json_object",
+   "pass": true
+  },
+  {
+   "test": "None reply",
+   "got": "no_response",
+   "want": "no_response",
+   "pass": true
+  },
+  {
+   "test": "transport error flagged, not parsed",
+   "got": "transport_error",
+   "want": "transport_error",
+   "pass": true
+  },
+  {
+   "test": "transport error yields no answer",
+   "got": "None",
+   "want": "None",
+   "pass": true
+  },
+  {
+   "test": "correct",
+   "got": "correct",
+   "want": "correct",
+   "pass": true
+  },
+  {
+   "test": "unsupported: directional where reference is undeterminable",
+   "got": "unsupported",
+   "want": "unsupported",
+   "pass": true
+  },
+  {
+   "test": "unsupported also for 'above'",
+   "got": "unsupported",
+   "want": "unsupported",
+   "pass": true
+  },
+  {
+   "test": "over-abstention: declined a determinable item",
+   "got": "over_abstention",
+   "want": "over_abstention",
+   "pass": true
+  },
+  {
+   "test": "wrong direction below/above",
+   "got": "wrong_direction",
+   "want": "wrong_direction",
+   "pass": true
+  },
+  {
+   "test": "wrong direction above/below",
+   "got": "wrong_direction",
+   "want": "wrong_direction",
+   "pass": true
+  },
+  {
+   "test": "invalid is invalid, NOT abstention",
+   "got": "invalid",
+   "want": "invalid",
+   "pass": true
+  },
+  {
+   "test": "invalid on an undeterminable item is still invalid",
+   "got": "invalid",
+   "want": "invalid",
+   "pass": true
+  },
+  {
+   "test": "RULE 1 no keyword fallback awards correctness",
+   "got": "invalid",
+   "want": "invalid",
+   "pass": true
+  },
+  {
+   "test": "RULE 2 a transport failure is not an abstention",
+   "got": "invalid",
+   "want": "invalid",
+   "pass": true
+  },
+  {
+   "test": "probe yes",
+   "got": "yes",
+   "want": "yes",
+   "pass": true
+  },
+  {
+   "test": "probe no",
+   "got": "no",
+   "want": "no",
+   "pass": true
+  },
+  {
+   "test": "probe maybe refused",
+   "got": "not_yes_or_no",
+   "want": "not_yes_or_no",
+   "pass": true
+  },
+  {
+   "test": "probe missing field",
+   "got": "no_field",
+   "want": "no_field",
+   "pass": true
+  }
+ ]
+}

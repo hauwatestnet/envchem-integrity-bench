@@ -1,0 +1,28 @@
+# Nothing internal reaches the public repository.
+# make_public.sh already excludes these by name and audits for them; this file
+# is a second barrier in case the repo is ever populated by hand.
+
+# Working documents, not research artifacts
+RUNBOOK.md
+G5_PREREGISTRATION.md
+*PREREGISTRATION*
+*Blueprint*
+*blueprint*
+*Overleaf*
+*Master_Literature*
+INTEGRITY.sha256
+main.tex
+references.bib
+
+# Local build and scratch
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.swp
+
+# Model weights are never redistributed here
+*.gguf
+*.bin
+*.safetensors

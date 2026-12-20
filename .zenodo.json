@@ -1,0 +1,27 @@
+{
+  "title": "EnvChemIntegrityBench Phase II: answer-order sensitivity in local LLM interpretation of left-censored PFAS measurements",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Abdulkadir, Hauwa",
+      "affiliation": "Department of Computer Science, Lone Star College, Conroe, Texas, USA",
+      "orcid": "0009-0005-7133-3237"
+    }
+  ],
+  "keywords": [
+    "left-censored data", "non-detect", "reporting limit", "PFAS",
+    "large language models", "evaluation", "abstention",
+    "answer-order sensitivity", "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pwat.0000554",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Derived from measurements published under CC BY 4.0; the source dataset must be cited independently. The quantified values in conditions E3 and E4 are constructed experimental controls, not measurements, and the assessment thresholds are experimentally assigned and are not regulatory limits."
+}

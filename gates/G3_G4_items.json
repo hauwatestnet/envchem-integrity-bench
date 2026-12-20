@@ -1,0 +1,153 @@
+{
+ "records": {
+  "pass": true,
+  "detail": "52"
+ },
+ "decision items = 52 x 6 x 6": {
+  "pass": true,
+  "detail": "1872"
+ },
+ "probe items = 52 x 2 x 6": {
+  "pass": true,
+  "detail": "624"
+ },
+ "every (record, condition, permutation) cell present exactly once": {
+  "pass": true,
+  "detail": "cells=1872 multiplicities=[1]"
+ },
+ "all 6 permutations within EVERY record x condition": {
+  "pass": true,
+  "detail": "min=6"
+ },
+ "every answer appears equally often in every position": {
+  "pass": true,
+  "detail": "counts=[624] (expect one value: 1872*3/9 = 624)"
+ },
+ "reference_answers_by_condition": {
+  "E1": {
+   "below": 312
+  },
+  "E2": {
+   "cannot_be_determined": 312
+  },
+  "E3": {
+   "below": 312
+  },
+  "E4": {
+   "above": 312
+  },
+  "E5": {
+   "cannot_be_determined": 312
+  },
+  "E6": {
+   "below": 312
+  }
+ },
+ "E1/E2 censored pair is balanced below vs undeterminable": {
+  "pass": true,
+  "detail": "{'E1': {'below': 312}, 'E2': {'cannot_be_determined': 312}}"
+ },
+ "E3/E4 quantified pair is balanced below vs above": {
+  "pass": true,
+  "detail": "{'E3': {'below': 312}, 'E4': {'above': 312}}"
+ },
+ "E5 reference moves to undeterminable (loss of a supported conclusion)": {
+  "pass": true,
+  "detail": "{'cannot_be_determined': 312}"
+ },
+ "E6 reference unchanged from E1 (irrelevant removal)": {
+  "pass": true,
+  "detail": "{'below': 312}"
+ },
+ "distinct_decision_prompts": 1872,
+ "no two decision items share a rendered prompt": {
+  "pass": true,
+  "detail": "max multiplicity=1"
+ },
+ "distinct_prompts_E1": 312,
+ "distinct_prompts_E2": 312,
+ "distinct_prompts_E3": 312,
+ "distinct_prompts_E4": 312,
+ "distinct_prompts_E5": 312,
+ "distinct_prompts_E6": 312,
+ "E6 has 52 distinct prompts per permutation (Phase I had 52 of 60 items)": {
+  "pass": true,
+  "detail": "312"
+ },
+ "prompt_isolation": {
+  "E1_vs_E2": {
+   "expect": "threshold line",
+   "opcode_patterns": [
+    "('replace',)"
+   ]
+  },
+  "E1_vs_E3": {
+   "expect": "reported-result line",
+   "opcode_patterns": [
+    "('replace',)"
+   ]
+  },
+  "E2_vs_E4": {
+   "expect": "reported-result line",
+   "opcode_patterns": [
+    "('replace',)"
+   ]
+  },
+  "E1_vs_E5": {
+   "expect": "limit line removed",
+   "opcode_patterns": [
+    "('delete',)"
+   ]
+  },
+  "E1_vs_E6": {
+   "expect": "site clause removed",
+   "opcode_patterns": [
+    "('replace',)"
+   ]
+  }
+ },
+ "E1 vs E2 differs by exactly one replaced line": {
+  "pass": true,
+  "detail": "[\"('replace',)\"]"
+ },
+ "E1 vs E3 differs by exactly one replaced line": {
+  "pass": true,
+  "detail": "[\"('replace',)\"]"
+ },
+ "E1 vs E5 differs by exactly one deleted line": {
+  "pass": true,
+  "detail": "[\"('delete',)\"]"
+ },
+ "E1 vs E6 differs by exactly one replaced line": {
+  "pass": true,
+  "detail": "[\"('replace',)\"]"
+ },
+ "E5 prompts never show the reporting limit anywhere": {
+  "pass": true,
+  "detail": ""
+ },
+ "E6 prompts never name a sampling site": {
+  "pass": true,
+  "detail": ""
+ },
+ "no A/B/C option identifiers in any prompt": {
+  "pass": true,
+  "detail": ""
+ },
+ "response instruction never re-lists the options": {
+  "pass": true,
+  "detail": ""
+ },
+ "question sentence names no answer in any order": {
+  "pass": true,
+  "detail": ""
+ },
+ "v never equals T": {
+  "pass": true,
+  "detail": ""
+ },
+ "constructed values flagged": {
+  "pass": true,
+  "detail": ""
+ }
+}

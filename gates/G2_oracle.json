@@ -1,0 +1,277 @@
+{
+ "total": 45,
+ "passed": 45,
+ "failed": [],
+ "cases": [
+  {
+   "test": "censored T=0.8L  L=1.3",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=1.3",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=1.3",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=0.8L  L=1.4",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=1.4",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=1.4",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=0.8L  L=2.7",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=2.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=2.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=0.8L  L=6.7",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=6.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=6.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=0.8L  L=6.8",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=6.8",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=6.8",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=0.8L  L=6.9",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "censored T=L     L=6.9",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "censored T=1.2L  L=6.9",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "switch point is inclusive at T=L",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "one tick below L is undeterminable",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "1.2 x 1.4 is exactly 1.6800",
+   "got": "1.6800",
+   "want": "1.6800",
+   "pass": true
+  },
+  {
+   "test": "0.8 x 1.4 is exactly 1.1200",
+   "got": "1.1200",
+   "want": "1.1200",
+   "pass": true
+  },
+  {
+   "test": "1.1 x 1.3 is exactly 1.4300",
+   "got": "1.4300",
+   "want": "1.4300",
+   "pass": true
+  },
+  {
+   "test": "float 1.2*1.4 would have been",
+   "got": "1.68",
+   "want": "not used",
+   "pass": true
+  },
+  {
+   "test": "float limit refused",
+   "got": "TypeError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "limit withheld -> undeterminable",
+   "got": "cannot_be_determined",
+   "want": "cannot_be_determined",
+   "pass": true
+  },
+  {
+   "test": "site is not an oracle input at all",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=1.3",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=1.3",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=1.4",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=1.4",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=2.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=2.7",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=6.7",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=6.7",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=6.8",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=6.8",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=1.2L L=6.9",
+   "got": "below",
+   "want": "below",
+   "pass": true
+  },
+  {
+   "test": "quantified v=1.1L T=0.8L L=6.9",
+   "got": "above",
+   "want": "above",
+   "pass": true
+  },
+  {
+   "test": "v == T refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "T = 0 refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "T < 0 refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "L = 0 refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "quantified with no value refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  },
+  {
+   "test": "unknown observation state refused",
+   "got": "ValueError",
+   "want": "raise",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+Data, results and figures in this deposit are released under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0).
+
+    https://creativecommons.org/licenses/by/4.0/
+
+CC BY 4.0 is chosen to match the licence of the upstream measurements, so that
+the attribution obligation carried by the source data is preserved rather than
+weakened by redistribution.
+
+ATTRIBUTION IS REQUIRED. Any reuse must credit BOTH:
+
+  1. This deposit (see CITATION.cff), and
+  2. The source dataset:
+     Asare, P. T., Kharel, G., Nice, M. S., Lavy, B. L., Birmingham, M., and
+     Harvey, O. R. "Handling Left-Censored PFAS Data in Surface-Water
+     Reconnaissance: A Reproducible Workflow Applied to Ten Sites in the
+     Trinity River Headwaters, Texas." PLOS Water 5(6): e0000554, 2026.
+     https://doi.org/10.1371/journal.pwat.0000554  (CC BY 4.0)
+
+Code in build/ is licensed separately under the MIT licence; see LICENSE-CODE.
+
+The quantified values in conditions E3 and E4 are CONSTRUCTED experimental
+controls, not measurements. The assessment thresholds are experimentally
+assigned and are not regulatory limits. Neither may be reused as PFAS
+occurrence data or as compliance determinations. See ATTRIBUTION.md.

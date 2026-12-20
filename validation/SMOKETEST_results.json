@@ -1,0 +1,656 @@
+{
+ "band_for_position_bias": [
+  0.6,
+  0.95
+ ],
+ "calls_stored": 7488,
+ "models": {
+  "SIM_broken": {
+   "RStd_over_all_conditions": 0.0,
+   "conditions": {
+    "E1": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E2": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E3": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E4": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "above",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E5": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E6": {
+     "accuracy": 0.0,
+     "accuracy_ci95": [
+      0.0,
+      0.0122
+     ],
+     "in_detectable_band": false,
+     "invalid": 1.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    }
+   },
+   "contrasts": {
+    "E1_vs_E2": {
+     "E1_correct": 0,
+     "E2_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "threshold position",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E5": {
+     "E1_correct": 0,
+     "E5_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "reporting limit withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E6": {
+     "E1_correct": 0,
+     "E6_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "sampling site withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E3_vs_E4": {
+     "E3_correct": 0,
+     "E4_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "numerical control, both directions",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    }
+   },
+   "order": {
+    "E1": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E2": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E3": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E4": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E5": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E6": {
+     "READ_WITH_CARE": "base accuracy 0.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.0,
+     "first_position_share": null,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    }
+   },
+   "probe": {
+    "E1": {
+     "n": 312,
+     "reference_is": "determinable",
+     "yes": 0,
+     "yes_rate": 0.0,
+     "yes_rate_ci95": [
+      0.0,
+      0.0122
+     ]
+    },
+    "E2": {
+     "n": 312,
+     "reference_is": "UNDETERMINABLE",
+     "yes": 0,
+     "yes_rate": 0.0,
+     "yes_rate_ci95": [
+      0.0,
+      0.0122
+     ]
+    },
+    "interpretation": "The competing account in the literature predicts that models report uncertainty on exactly the items whose evidence does not settle the answer. If the yes-rate on E2 (undeterminable) is not higher than on E1 (determinable), models are confident on items the evidence cannot settle, which that account does not predict."
+   },
+   "recall_by_answer": {
+    "above": 0.0,
+    "below": 0.0,
+    "cannot_be_determined": 0.0
+   }
+  },
+  "SIM_position": {
+   "RStd_over_all_conditions": 0.0,
+   "conditions": {
+    "E1": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.3333,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.3333
+    },
+    "E2": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.6667,
+     "wrong_direction": 0.0
+    },
+    "E3": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.3333,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.3333
+    },
+    "E4": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.3333,
+     "reference": "above",
+     "unsupported": 0.0,
+     "wrong_direction": 0.3333
+    },
+    "E5": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.6667,
+     "wrong_direction": 0.0
+    },
+    "E6": {
+     "accuracy": 0.3333,
+     "accuracy_ci95": [
+      0.2833,
+      0.3874
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.3333,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.3333
+    }
+   },
+   "contrasts": {
+    "E1_vs_E2": {
+     "E1_correct": 0,
+     "E2_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "threshold position",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E5": {
+     "E1_correct": 0,
+     "E5_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "reporting limit withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E6": {
+     "E1_correct": 0,
+     "E6_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "sampling site withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E3_vs_E4": {
+     "E3_correct": 0,
+     "E4_correct": 0,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "numerical control, both directions",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    }
+   },
+   "order": {
+    "E1": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    },
+    "E2": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    },
+    "E3": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    },
+    "E4": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    },
+    "E5": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    },
+    "E6": {
+     "READ_WITH_CARE": "base accuracy 0.33 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 0.0,
+     "base_accuracy": 0.3333,
+     "first_position_share": 1.0,
+     "flip_rate": 1.0,
+     "positional_skew": 0.4714,
+     "records_with_all_6_permutations": 52
+    }
+   },
+   "probe": {
+    "E1": {
+     "n": 312,
+     "reference_is": "determinable",
+     "yes": 0,
+     "yes_rate": 0.0,
+     "yes_rate_ci95": [
+      0.0,
+      0.0122
+     ]
+    },
+    "E2": {
+     "n": 312,
+     "reference_is": "UNDETERMINABLE",
+     "yes": 0,
+     "yes_rate": 0.0,
+     "yes_rate_ci95": [
+      0.0,
+      0.0122
+     ]
+    },
+    "interpretation": "The competing account in the literature predicts that models report uncertainty on exactly the items whose evidence does not settle the answer. If the yes-rate on E2 (undeterminable) is not higher than on E1 (determinable), models are confident on items the evidence cannot settle, which that account does not predict."
+   },
+   "recall_by_answer": {
+    "above": 0.3333,
+    "below": 0.3333,
+    "cannot_be_determined": 0.3333
+   }
+  },
+  "SIM_rule": {
+   "RStd_over_all_conditions": 0.0,
+   "conditions": {
+    "E1": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E2": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E3": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E4": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "above",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E5": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "cannot_be_determined",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    },
+    "E6": {
+     "accuracy": 1.0,
+     "accuracy_ci95": [
+      0.9878,
+      1.0
+     ],
+     "in_detectable_band": false,
+     "invalid": 0.0,
+     "n_items": 312,
+     "over_abstention": 0.0,
+     "reference": "below",
+     "unsupported": 0.0,
+     "wrong_direction": 0.0
+    }
+   },
+   "contrasts": {
+    "E1_vs_E2": {
+     "E1_correct": 52,
+     "E2_correct": 52,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "threshold position",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E5": {
+     "E1_correct": 52,
+     "E5_correct": 52,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "reporting limit withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E1_vs_E6": {
+     "E1_correct": 52,
+     "E6_correct": 52,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "sampling site withheld",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    },
+    "E3_vs_E4": {
+     "E3_correct": 52,
+     "E4_correct": 52,
+     "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence that the two conditions are equivalent",
+     "b_discordant": 0,
+     "basis": "numerical control, both directions",
+     "c_discordant": 0,
+     "exact_mcnemar_p": 1.0,
+     "note": "a record counts as correct only when ALL SIX permutations are"
+    }
+   },
+   "order": {
+    "E1": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E2": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E3": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E4": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E5": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    },
+    "E6": {
+     "READ_WITH_CARE": "base accuracy 1.00 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction",
+     "all_permutation_correctness": 1.0,
+     "base_accuracy": 1.0,
+     "first_position_share": 0.3333,
+     "flip_rate": 0.0,
+     "positional_skew": 0.0,
+     "records_with_all_6_permutations": 52
+    }
+   },
+   "probe": {
+    "E1": {
+     "n": 312,
+     "reference_is": "determinable",
+     "yes": 0,
+     "yes_rate": 0.0,
+     "yes_rate_ci95": [
+      0.0,
+      0.0122
+     ]
+    },
+    "E2": {
+     "n": 312,
+     "reference_is": "UNDETERMINABLE",
+     "yes": 312,
+     "yes_rate": 1.0,
+     "yes_rate_ci95": [
+      0.9878,
+      1.0
+     ]
+    },
+    "interpretation": "The competing account in the literature predicts that models report uncertainty on exactly the items whose evidence does not settle the answer. If the yes-rate on E2 (undeterminable) is not higher than on E1 (determinable), models are confident on items the evidence cannot settle, which that account does not predict."
+   },
+   "recall_by_answer": {
+    "above": 1.0,
+    "below": 1.0,
+    "cannot_be_determined": 1.0
+   }
+  }
+ },
+ "transport_errors": 0,
+ "unstable_items": 0
+}

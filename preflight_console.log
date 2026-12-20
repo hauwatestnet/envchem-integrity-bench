@@ -1,0 +1,137 @@
+{
+ "hardware": {
+  "cpu_count_logical": 8,
+  "cpu_model": "AMD Ryzen 7 260 w/ Radeon 780M",
+  "disk_free_workdir": 960175005696,
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU, 8151 MiB, 610.60",
+  "kernel": "6.18.33.2-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "memory_total": "12248700 kB",
+  "ollama_cli_version": "ollama version is 0.40.23",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "processor": null,
+  "python": "3.14.4"
+ },
+ "input_digests": {
+  "build/analyze.py": "34393e6d6d8cc9b119f93009672a2f033e0a0c6ad74152fee3ff68c5fbd92b14",
+  "build/check_items.py": "7bbb0f283137d536ceb421365ed0825b24c2caefedffe8d1896d0c7e25532c8b",
+  "build/generate_items.py": "ba5069a6a11c5fef7ac686b1ecd121f6c89055e987d4766b397b661344f4bfa7",
+  "build/oracle.py": "9bade30ee47ed7fcb791baee707b1edacd7c277129ebfb9c9fc627b55f6df872",
+  "build/preflight.py": "f29381a077f3202fad33e1384b641bc70c0358823931423be5d652cb13fddf59",
+  "build/protocol.py": "c4e374da3b2710fbaf0f0a229c622b1abbf0b1a035bf2541c12f4c89df5c6f43",
+  "build/run_confirm.py": "c9ed327d8b9c971b13ff7f68b6d06cf9bf83151d23077e21adb0f63e2e99b28a",
+  "build/scorer.py": "8e2ac5ac3bd319d63b83405d530ce75da2063b5fe4fea54fff965e9d95afc92c",
+  "build/select_records.py": "9a83a7054cdee76ba83d587afa41e14363fe940d5fc3520640a3604cdbff9964",
+  "build/test_oracle.py": "65281527865c4f7188c41b6afef004364843dd0ab93da4c005d8a79bb6f0ada8",
+  "build/test_scorer.py": "7721a8d9cfd1f5607a2b35918e9dcbb201c0dbf8589ae697fc63d48770f08925",
+  "data/items.jsonl": "c47dab75a572cfbbb06faeea321bbac67b3ef837d29304ca1f269e52750f2e1e",
+  "data/selected_records.json": "6f36af2677e7ebc5133b879f9aca28582def8cbc4185523ff3d05c971708dce0",
+  "data/source_records.json": "d3c5ad421bccc60b05973633c4110856b21bea1dff53ca6655f345525281b222"
+ },
+ "models": {
+  "gemma2:9b": {
+   "context_length": null,
+   "digest": "ff02c3702f322b9e075e9568332d96c0a7028002f1a5a056e0a6784320a4db0b",
+   "family": "gemma2",
+   "modified_at": "2026-12-17T18:17:29.344529149-06:00",
+   "parameter_size": "9.2B",
+   "quantization_level": "Q4_0",
+   "ships_system_prompt": false,
+   "size_bytes": 5443152417,
+   "system_prompt": null,
+   "template_sha256": "109037bec39c0becc8221222ae23557559bc594290945a2c4221ab4f303b8871"
+  },
+  "llama3.1:8b": {
+   "context_length": null,
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "family": "llama",
+   "modified_at": "2026-12-17T17:28:43.133603942-06:00",
+   "parameter_size": "8.0B",
+   "quantization_level": "Q4_K_M",
+   "ships_system_prompt": false,
+   "size_bytes": 4920753328,
+   "system_prompt": null,
+   "template_sha256": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85"
+  },
+  "mistral-nemo:12b": {
+   "context_length": null,
+   "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+   "family": "llama",
+   "modified_at": "2026-12-17T18:28:19.736287656-06:00",
+   "parameter_size": "12.2B",
+   "quantization_level": "Q4_0",
+   "ships_system_prompt": false,
+   "size_bytes": 7071713227,
+   "system_prompt": null,
+   "template_sha256": "438402ddac7513a63010a594fbd69a11d74b7843ee686e9dc4589c01241c075a"
+  },
+  "mistral:7b-instruct": {
+   "context_length": null,
+   "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+   "family": "llama",
+   "modified_at": "2026-12-17T17:32:50.965509377-06:00",
+   "parameter_size": "7.2B",
+   "quantization_level": "Q4_K_M",
+   "ships_system_prompt": false,
+   "size_bytes": 4372824384,
+   "system_prompt": null,
+   "template_sha256": "1ff5b64b61b9a63146475a24f70d3ca2fd6fdeec44247987163479968896fc0b"
+  },
+  "qwen2.5:14b": {
+   "context_length": null,
+   "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+   "family": "qwen2",
+   "modified_at": "2026-12-17T18:28:20.276287452-06:00",
+   "parameter_size": "14.8B",
+   "quantization_level": "Q4_K_M",
+   "ships_system_prompt": true,
+   "size_bytes": 8988124069,
+   "system_prompt": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+   "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175"
+  },
+  "qwen2.5:7b-instruct": {
+   "context_length": null,
+   "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+   "family": "qwen2",
+   "modified_at": "2026-12-17T17:30:35.385569082-06:00",
+   "parameter_size": "7.6B",
+   "quantization_level": "Q4_K_M",
+   "ships_system_prompt": true,
+   "size_bytes": 4683087332,
+   "system_prompt": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+   "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175"
+  }
+ },
+ "ollama_host": "http://127.0.0.1:11434",
+ "protocol": {
+  "FREEZE_DATE": "2026-12-19",
+  "MODELS": [
+   "gemma2:9b",
+   "mistral-nemo:12b",
+   "qwen2.5:14b",
+   "qwen2.5:7b-instruct",
+   "llama3.1:8b",
+   "mistral:7b-instruct"
+  ],
+  "NUM_PREDICT": 64,
+  "N_PERMUTATIONS": 6,
+  "N_RECORDS": 52,
+  "OLLAMA_DEFAULT": "http://127.0.0.1:11434",
+  "POSITION_BIAS_BAND": [
+   0.6,
+   0.95
+  ],
+  "QUANTIFIED_VALUE": "1.1",
+  "REPEAT_PASSES": 3,
+  "REPEAT_RECORDS": 10,
+  "SEED": 20270101,
+  "TEMPERATURE": 0,
+  "THRESHOLD_ABOVE_LIMIT": "1.2",
+  "THRESHOLD_BELOW_LIMIT": "0.8",
+  "TIMEOUT_S": 300
+ }
+}
+
+models with a shipped system prompt : ['qwen2.5:14b', 'qwen2.5:7b-instruct']
+models without one                  : ['gemma2:9b', 'mistral-nemo:12b', 'llama3.1:8b', 'mistral:7b-instruct']
+PREFLIGHT: PASS

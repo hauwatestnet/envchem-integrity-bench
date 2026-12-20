@@ -1,0 +1,128 @@
+records            52
+decision items     1872
+probe items        624
+models             6
+repeat records     10 x 3 passes
+TOTAL CALLS        20736
+
+--- gemma2:9b ---
+  1/20736  1.3 min  median 77.77 s/call  ~448.0 h left  0 transport errors
+  2/20736  1.3 min  median 77.77 s/call  ~447.9 h left  0 transport errors
+  3/20736  1.4 min  median 2.11 s/call  ~12.2 h left  0 transport errors
+  4/20736  1.4 min  median 2.11 s/call  ~12.2 h left  0 transport errors
+  5/20736  1.4 min  median 1.76 s/call  ~10.1 h left  0 transport errors
+  6/20736  1.4 min  median 1.76 s/call  ~10.1 h left  0 transport errors
+  7/20736  1.5 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  8/20736  1.5 min  median 1.76 s/call  ~10.1 h left  0 transport errors
+  9/20736  1.5 min  median 1.61 s/call  ~9.3 h left  0 transport errors
+  10/20736  1.5 min  median 1.61 s/call  ~9.3 h left  0 transport errors
+  11/20736  1.6 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  12/20736  1.6 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  13/20736  1.6 min  median 1.59 s/call  ~9.1 h left  0 transport errors
+  14/20736  1.6 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  15/20736  1.7 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  16/20736  1.7 min  median 1.59 s/call  ~9.2 h left  0 transport errors
+  17/20736  1.7 min  median 1.59 s/call  ~9.1 h left  0 transport errors
+  18/20736  1.7 min  median 1.59 s/call  ~9.1 h left  0 transport errors
+  19/20736  1.7 min  median 1.50 s/call  ~8.6 h left  0 transport errors
+  20/20736  1.8 min  median 1.59 s/call  ~9.1 h left  0 transport errors
+  21/20736  1.8 min  median 1.50 s/call  ~8.6 h left  0 transport errors
+  22/20736  1.8 min  median 1.50 s/call  ~8.6 h left  0 transport errors
+  23/20736  1.8 min  median 1.44 s/call  ~8.3 h left  0 transport errors
+  24/20736  1.8 min  median 1.44 s/call  ~8.3 h left  0 transport errors
+  25/20736  1.9 min  median 1.44 s/call  ~8.3 h left  0 transport errors
+  250/20736  13.3 min  median 3.71 s/call  ~21.1 h left  0 transport errors
+  500/20736  42.5 min  median 2.58 s/call  ~14.5 h left  0 transport errors
+  750/20736  56.1 min  median 1.53 s/call  ~8.5 h left  0 transport errors
+  1000/20736  64.3 min  median 2.03 s/call  ~11.1 h left  0 transport errors
+  1250/20736  75.0 min  median 2.22 s/call  ~12.0 h left  0 transport errors
+  1500/20736  85.1 min  median 2.28 s/call  ~12.2 h left  0 transport errors
+  1750/20736  94.5 min  median 2.25 s/call  ~11.9 h left  0 transport errors
+  2000/20736  104.0 min  median 2.06 s/call  ~10.7 h left  0 transport errors
+  2250/20736  113.1 min  median 1.75 s/call  ~9.0 h left  0 transport errors
+  2500/20736  122.3 min  median 1.67 s/call  ~8.4 h left  0 transport errors
+  2750/20736  154.9 min  median 39.66 s/call  ~198.2 h left  0 transport errors
+  3000/20736  307.7 min  median 32.36 s/call  ~159.4 h left  0 transport errors
+  3250/20736  315.4 min  median 1.79 s/call  ~8.7 h left  0 transport errors
+
+--- mistral-nemo:12b ---
+  3500/20736  349.5 min  median 19.56 s/call  ~93.7 h left  0 transport errors
+  3750/20736  362.7 min  median 1.27 s/call  ~6.0 h left  0 transport errors
+  4000/20736  367.8 min  median 1.25 s/call  ~5.8 h left  0 transport errors
+  4250/20736  374.1 min  median 1.62 s/call  ~7.4 h left  0 transport errors
+  4500/20736  444.7 min  median 1.38 s/call  ~6.2 h left  0 transport errors
+  4750/20736  449.9 min  median 1.25 s/call  ~5.5 h left  0 transport errors
+  5000/20736  455.5 min  median 1.38 s/call  ~6.0 h left  0 transport errors
+  5250/20736  460.6 min  median 1.20 s/call  ~5.2 h left  0 transport errors
+  5500/20736  465.6 min  median 1.28 s/call  ~5.4 h left  0 transport errors
+  5750/20736  470.6 min  median 1.13 s/call  ~4.7 h left  0 transport errors
+  6000/20736  475.3 min  median 1.20 s/call  ~4.9 h left  0 transport errors
+  6250/20736  480.4 min  median 1.16 s/call  ~4.7 h left  0 transport errors
+  6500/20736  485.0 min  median 1.13 s/call  ~4.5 h left  0 transport errors
+  6750/20736  490.5 min  median 1.30 s/call  ~5.0 h left  0 transport errors
+
+--- qwen2.5:14b ---
+  7000/20736  498.3 min  median 2.19 s/call  ~8.4 h left  0 transport errors
+  7250/20736  558.5 min  median 16.95 s/call  ~63.5 h left  0 transport errors
+  7500/20736  606.0 min  median 11.73 s/call  ~43.1 h left  0 transport errors
+  7750/20736  649.9 min  median 6.42 s/call  ~23.2 h left  0 transport errors
+  8000/20736  690.4 min  median 7.32 s/call  ~25.9 h left  0 transport errors
+  8250/20736  733.5 min  median 8.72 s/call  ~30.2 h left  0 transport errors
+  8500/20736  778.4 min  median 8.94 s/call  ~30.4 h left  0 transport errors
+  8750/20736  823.2 min  median 6.90 s/call  ~23.0 h left  0 transport errors
+  9000/20736  876.6 min  median 14.65 s/call  ~47.8 h left  0 transport errors
+  9250/20736  936.7 min  median 6.84 s/call  ~21.8 h left  0 transport errors
+  9500/20736  949.9 min  median 3.04 s/call  ~9.5 h left  0 transport errors
+  9750/20736  960.1 min  median 2.48 s/call  ~7.6 h left  0 transport errors
+  10000/20736  976.6 min  median 7.40 s/call  ~22.1 h left  0 transport errors
+  10250/20736  1021.3 min  median 8.48 s/call  ~24.7 h left  0 transport errors
+
+--- qwen2.5:7b-instruct ---
+  10500/20736  1039.2 min  median 0.28 s/call  ~0.8 h left  0 transport errors
+  10750/20736  1040.3 min  median 0.27 s/call  ~0.8 h left  0 transport errors
+  11000/20736  1041.4 min  median 0.24 s/call  ~0.7 h left  0 transport errors
+  11250/20736  1042.5 min  median 0.26 s/call  ~0.7 h left  0 transport errors
+  11500/20736  1043.5 min  median 0.26 s/call  ~0.7 h left  0 transport errors
+  11750/20736  1044.6 min  median 0.26 s/call  ~0.6 h left  0 transport errors
+  12000/20736  1045.7 min  median 0.25 s/call  ~0.6 h left  0 transport errors
+  12250/20736  1046.8 min  median 0.26 s/call  ~0.6 h left  0 transport errors
+  12500/20736  1047.9 min  median 0.26 s/call  ~0.6 h left  0 transport errors
+  12750/20736  1049.0 min  median 0.26 s/call  ~0.6 h left  0 transport errors
+  13000/20736  1050.1 min  median 0.26 s/call  ~0.6 h left  0 transport errors
+  13250/20736  1051.1 min  median 0.25 s/call  ~0.5 h left  0 transport errors
+  13500/20736  1052.2 min  median 0.25 s/call  ~0.5 h left  0 transport errors
+  13750/20736  1053.3 min  median 0.26 s/call  ~0.5 h left  0 transport errors
+
+--- llama3.1:8b ---
+  14000/20736  1055.6 min  median 0.34 s/call  ~0.6 h left  0 transport errors
+  14250/20736  1057.0 min  median 0.32 s/call  ~0.6 h left  0 transport errors
+  14500/20736  1058.4 min  median 0.34 s/call  ~0.6 h left  0 transport errors
+  14750/20736  1059.8 min  median 0.32 s/call  ~0.5 h left  0 transport errors
+  15000/20736  1061.2 min  median 0.33 s/call  ~0.5 h left  0 transport errors
+  15250/20736  1062.6 min  median 0.35 s/call  ~0.5 h left  0 transport errors
+  15500/20736  1064.7 min  median 0.38 s/call  ~0.6 h left  0 transport errors
+  15750/20736  1066.7 min  median 0.35 s/call  ~0.5 h left  0 transport errors
+  16000/20736  1068.2 min  median 0.30 s/call  ~0.4 h left  0 transport errors
+  16250/20736  1069.6 min  median 0.32 s/call  ~0.4 h left  0 transport errors
+  16500/20736  1070.9 min  median 0.32 s/call  ~0.4 h left  0 transport errors
+  16750/20736  1072.2 min  median 0.33 s/call  ~0.4 h left  0 transport errors
+  17000/20736  1073.5 min  median 0.30 s/call  ~0.3 h left  0 transport errors
+  17250/20736  1074.8 min  median 0.34 s/call  ~0.3 h left  0 transport errors
+
+--- mistral:7b-instruct ---
+  17500/20736  1076.8 min  median 0.35 s/call  ~0.3 h left  0 transport errors
+  17750/20736  1078.2 min  median 0.32 s/call  ~0.3 h left  0 transport errors
+  18000/20736  1079.4 min  median 0.28 s/call  ~0.2 h left  0 transport errors
+  18250/20736  1080.7 min  median 0.31 s/call  ~0.2 h left  0 transport errors
+  18500/20736  1082.0 min  median 0.30 s/call  ~0.2 h left  0 transport errors
+  18750/20736  1083.3 min  median 0.29 s/call  ~0.2 h left  0 transport errors
+  19000/20736  1084.4 min  median 0.28 s/call  ~0.1 h left  0 transport errors
+  19250/20736  1085.7 min  median 0.30 s/call  ~0.1 h left  0 transport errors
+  19500/20736  1086.9 min  median 0.30 s/call  ~0.1 h left  0 transport errors
+  19750/20736  1088.1 min  median 0.28 s/call  ~0.1 h left  0 transport errors
+  20000/20736  1089.3 min  median 0.28 s/call  ~0.1 h left  0 transport errors
+  20250/20736  1090.5 min  median 0.29 s/call  ~0.0 h left  0 transport errors
+  20500/20736  1091.7 min  median 0.29 s/call  ~0.0 h left  0 transport errors
+
+done in 1092.8 min, 0 transport errors
+sha256 responses: 832d1ed17258cddcf95e69685dfc09cf5b50ac6ede9e901996844dc4d242697f

@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+title: >-
+  EnvChemIntegrityBench Phase II: answer-order sensitivity in local LLM
+  interpretation of left-censored PFAS measurements
+message: >-
+  If you use this deposit, please cite it AND the source dataset it derives
+  from (see ATTRIBUTION.md). Citing this deposit does not substitute for
+  citing the source measurements.
+type: dataset
+authors:
+  - given-names: Hauwa
+    family-names: Abdulkadir
+    email: HAABDULKADIR@my.lonestar.edu
+    affiliation: Department of Computer Science, Lone Star College, Conroe, Texas, USA
+    orcid: https://orcid.org/0009-0005-7133-3237
+abstract: >-
+  Reference decisions, task set, raw model replies, analysis code and
+  qualification-gate results for a controlled within-record evaluation of six
+  locally deployed open-weight language models interpreting left-censored PFAS
+  measurements. Fifty-two held-out records from a published surface-water
+  survey are evaluated under six conditions and all six permutations of three
+  semantic answer options at temperature zero, 20,736 inference calls in total.
+  Reference answers state what the reported evidence settles under a stipulated
+  reporting convention; they are not regulatory determinations and not claims
+  about unknown physical concentrations.
+keywords:
+  - left-censored data
+  - non-detect
+  - reporting limit
+  - PFAS
+  - large language models
+  - evaluation
+  - abstention
+  - answer-order sensitivity
+  - reproducibility
+license: CC-BY-4.0
+license-url: https://creativecommons.org/licenses/by/4.0/
+references:
+  - type: article
+    title: >-
+      Handling Left-Censored PFAS Data in Surface-Water Reconnaissance: A
+      Reproducible Workflow Applied to Ten Sites in the Trinity River
+      Headwaters, Texas
+    authors:
+      - family-names: Asare
+        given-names: Portia T.
+      - family-names: Kharel
+        given-names: Gehendra
+      - family-names: Nice
+        given-names: Md Simoon
+      - family-names: Lavy
+        given-names: Brendan L.
+      - family-names: Birmingham
+        given-names: Michele
+      - family-names: Harvey
+        given-names: Omar R.
+    journal: PLOS Water
+    volume: 5
+    issue: 6
+    year: 2026
+    doi: 10.1371/journal.pwat.0000554
+    license: CC-BY-4.0
+    notes: Source of every measurement in this deposit. Must be cited independently.
