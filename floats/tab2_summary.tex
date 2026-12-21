@@ -1,20 +1,20 @@
 \begin{table*}[t]
-\caption{\textbf{Per-model summary.} Accuracy on the balanced pair (E1, E2) and on the quantified controls (E3, E4); recall per reference answer over all six conditions with its spread, RStd; and the probe yes-rate on E1/E2. Metrics are defined in Section~\ref{sec:methods}-D. Intervals are given in the released results file.}
+\caption{\textbf{Per-model accuracy and order sensitivity.} Flip rate is the share of records whose answer changes across the six permutations; APC is the share correct under all six. Metrics are defined in Section~\ref{sec:methods}-D and conditions in Table~\ref{tab:conditions}. Intervals, recall and probe rates are in the released results file.}
 \label{tab:summary}
 \centering
 \footnotesize
-\begin{tabular}{@{}lccc cc ccc cc@{}}
+\begin{tabular}{@{}l ccccc cc cc@{}}
 \toprule
-& \multicolumn{3}{c}{Balanced pair} & \multicolumn{2}{c}{Quantified} & \multicolumn{3}{c}{Recall by answer} & &\\
-\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
-Model & E1 & E2 & mean & E3 & E4 & bel. & abv. & \textit{can.} & RStd & Probe\\
+& \multicolumn{5}{c}{Accuracy} & \multicolumn{2}{c}{Flip rate} & \multicolumn{2}{c}{APC}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+Model & E1 & E2 & mean & E3 & E4 & E1 & E2 & E1 & E2\\
 \midrule
-gemma2 9B & 0.90 & 0.26 & 0.58 & 1.00 & 0.98 & 0.95 & 0.98 & \textbf{0.18} & 0.37 & 1.00/1.00\\
-nemo 12B & 0.08 & 1.00 & 0.54 & 0.13 & 0.02 & 0.16 & 0.02 & \textbf{0.84} & 0.36 & 1.00/1.00\\
-qwen 14B & 0.70 & 0.09 & 0.39 & 1.00 & 0.99 & 0.69 & 0.99 & \textbf{0.50} & 0.20 & 0.00/0.00\\
-qwen 7B & 0.83 & 0.28 & 0.55 & 1.00 & 0.46 & 0.89 & 0.46 & \textbf{0.15} & 0.30 & 0.00/0.00\\
-llama 8B & 0.17 & 0.84 & 0.50 & 0.79 & 0.49 & 0.38 & 0.49 & \textbf{0.51} & 0.06 & 1.00/1.00\\
-mistral 7B & 0.43 & 0.53 & 0.48 & 0.31 & 0.00 & 0.41 & 0.00 & \textbf{0.56} & 0.24 & 0.00/0.04\\
+gemma2 9B & 0.90 & 0.26 & 0.58 & 1.00 & 0.98 & 0.48 & 0.88 & 0.52 & 0.00\\
+nemo 12B & 0.08 & 1.00 & 0.54 & 0.13 & 0.02 & 0.46 & 0.00 & 0.00 & 1.00\\
+qwen 14B & 0.70 & 0.09 & 0.39 & 1.00 & 0.99 & 0.92 & 0.52 & 0.08 & 0.00\\
+qwen 7B & 0.83 & 0.28 & 0.55 & 1.00 & 0.46 & 0.69 & 1.00 & 0.31 & 0.00\\
+llama 8B & 0.17 & 0.84 & 0.50 & 0.79 & 0.49 & 1.00 & 0.98 & 0.00 & 0.02\\
+mistral 7B & 0.43 & 0.53 & 0.48 & 0.31 & 0.00 & 1.00 & 1.00 & 0.00 & 0.00\\
 \bottomrule
 \end{tabular}
 \end{table*}

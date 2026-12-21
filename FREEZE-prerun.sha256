@@ -1,0 +1,47 @@
+# Phase II protocol freeze
+# Generated before any Phase II inference. Verify: sha256sum -c FREEZE.sha256
+#
+# UPSTREAM, read-only, NOT modified by anything in this kit:
+#   PLOS Water S2 Table (journal.pwat.0000554.s002.docx)
+#     5f807bfeebfc1d915c58e5896f9e1a6c57822a44271a79398d38d35b0a203b28
+#   Phase I items.jsonl (source of the exclusion list)
+#     ed50ef71af9cd9f7b4c421da20d9293e5bcde0943574462a78c02f3fa83e73b6
+#   Literature database EnvChemIntegrityBench_Master_Literature_Extraction.csv
+#     636237ee9cdf8fb2a67a04638ee418dea2e9694601bccc7ff4043dd8270fda6e
+#
+# GATES PASSED AT FREEZE:
+#   G1 dataset   400 records / 318 censored / 82 quantified / 10 sites, matches publication
+#   G1 selection 52 records, unique (analyte, limit) pairs, PASS
+#   G2 oracle    45/45 boundary tests PASS
+#   G3/G4 items  23/23 completeness and isolation checks PASS
+#   G5 scorer    31/31 fixture tests PASS
+#   PORTABILITY  whole kit re-run from an unrelated directory: byte-identical
+#                output, no absolute path in any script
+#   G9 analysis  validated against synthetic models of known behaviour
+#
+# NOT YET DONE: G6 execution manifest, G8 scientific execution.
+#   Those are produced on the run machine by preflight.py and run_confirm.py.
+#
+3a1e52ba949c523b76d65b8ad8fffffa654d8c5982aec3e54f9fcd29db97eca9  RUNBOOK.md
+34393e6d6d8cc9b119f93009672a2f033e0a0c6ad74152fee3ff68c5fbd92b14  build/analyze.py
+7bbb0f283137d536ceb421365ed0825b24c2caefedffe8d1896d0c7e25532c8b  build/check_items.py
+ba5069a6a11c5fef7ac686b1ecd121f6c89055e987d4766b397b661344f4bfa7  build/generate_items.py
+9bade30ee47ed7fcb791baee707b1edacd7c277129ebfb9c9fc627b55f6df872  build/oracle.py
+f29381a077f3202fad33e1384b641bc70c0358823931423be5d652cb13fddf59  build/preflight.py
+c4e374da3b2710fbaf0f0a229c622b1abbf0b1a035bf2541c12f4c89df5c6f43  build/protocol.py
+c9ed327d8b9c971b13ff7f68b6d06cf9bf83151d23077e21adb0f63e2e99b28a  build/run_confirm.py
+8e2ac5ac3bd319d63b83405d530ce75da2063b5fe4fea54fff965e9d95afc92c  build/scorer.py
+9a83a7054cdee76ba83d587afa41e14363fe940d5fc3520640a3604cdbff9964  build/select_records.py
+65281527865c4f7188c41b6afef004364843dd0ab93da4c005d8a79bb6f0ada8  build/test_oracle.py
+7721a8d9cfd1f5607a2b35918e9dcbb201c0dbf8589ae697fc63d48770f08925  build/test_scorer.py
+c47dab75a572cfbbb06faeea321bbac67b3ef837d29304ca1f269e52750f2e1e  data/items.jsonl
+00f1719cec54d9917130cc3b3a8c4689c733534b3638eaca442dd766c75e75a6  data/phase1_used_records.json
+6f36af2677e7ebc5133b879f9aca28582def8cbc4185523ff3d05c971708dce0  data/selected_records.json
+d3c5ad421bccc60b05973633c4110856b21bea1dff53ca6655f345525281b222  data/source_records.json
+d41ec5cf4b5a29f1344ecb77e1474831ef37879b33a89e5f848f2f27747cc645  gates/G1_dataset.json
+4221c62e246931427dcce06f95226766b3ff3f9d3999e8f982d19a554658895b  gates/G1_selection.json
+5497d44bcb8fc9ede47fc6ba4dd315e847dd727a83a4f3ed776198ee47f1f6b2  gates/G2_oracle.json
+04dc1658b1aa4731f6564afe8fef168f75f7abb8f8518b89d764a8d313a72ae4  gates/G3_G4_items.json
+af5af1ea2ba0322e1a0c26bae34489047ff50a1b8b80b973518f85912f032cea  gates/G5_scorer.json
+4c73146bfa4e0c46218050dfdec844d3f77f4821089c464ed5572a9d3056eba7  gates/SMOKETEST_results.json
+a933b93811ad984ec945c33147a97ee1817979f8f1704312c96dd057af91a6ed  gates/SMOKETEST_synthetic_responses.jsonl

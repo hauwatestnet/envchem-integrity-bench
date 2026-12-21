@@ -210,9 +210,17 @@ def main():
                     byrec[i["record_id"]][i["permutation"]] = majority(labs)
             full = {r: d for r, d in byrec.items() if len(d) == 6}
             flips = sum(1 for d in full.values() if len(set(d.values())) > 1)
-            apc = sum(1 for r, d in full.items()
-                      if all(v == items[next(i["item_id"] for i in ids
-                             if i["record_id"] == r)]["truth"] for v in d.values()))
+            # Every item in a condition carries the same reference answer, so
+            # one lookup serves the whole cell.
+            ref = ids[0]["truth"]
+            apc = sum(1 for d in full.values() if all(v == ref for v in d.values()))
+            # CONDITIONAL all-permutation correctness: among records the model
+            # got right under AT LEAST ONE ordering, the share it got right
+            # under ALL SIX. Plain APC confounds two things -- a model may score
+            # 0 because it cannot do the task at all, or because ordering moves
+            # it on and off the right answer. This ratio separates them, and is
+            # UNDEFINED (None) when no record was ever correct.
+            n_any = sum(1 for d in full.values() if any(v == ref for v in d.values()))
             # positional skew: SD of the share of replies equal to the option
             # occupying each position, across the three positions
             share = collections.Counter()
@@ -240,6 +248,8 @@ def main():
                 "records_with_all_6_permutations": len(full),
                 "flip_rate": round(flips / len(full), 4) if full else None,
                 "all_permutation_correctness": round(apc / len(full), 4) if full else None,
+                "records_correct_under_any_ordering": n_any,
+                "conditional_apc": (round(apc / n_any, 4) if n_any else None),
                 "positional_skew": round(skew, 4),
                 "first_position_share": round(share[0] / tot, 4) if tot else None,
                 "base_accuracy": round(acc, 4),
@@ -256,10 +266,11 @@ def main():
                 # read as implying a low flip rate.
                 "READ_WITH_CARE": (None if BAND[0] <= acc <= BAND[1] else
                                    f"base accuracy {acc:.2f} lies outside the "
-                                   f"{BAND[0]}-{BAND[1]} band; flip rate and "
-                                   f"skew here are constrained by the accuracy "
-                                   f"and support NO inference about positional "
-                                   f"preference, in either direction"),
+                                   f"{BAND[0]}-{BAND[1]} range reported "
+                                   f"ELSEWHERE, for a different benchmark and "
+                                   f"diagnostic; this run does not validate "
+                                   f"that range. Flagged as a diagnostic only. "
+                                   f"No reported claim rests on it"),
             }
 
         # --- RStd, once per model over ALL conditions ---------------------
@@ -326,6 +337,20 @@ def main():
             res["majority_of_six"]["status"] = "POST HOC sensitivity analysis"
             M["contrasts"][f"{a}_vs_{b}"] = res
 
+        # The four pre-specified contrasts form one family per model. Reporting
+        # 24 unadjusted tests across six models and calling the small ones
+        # significant is the error this guards against. Holm is used because it
+        # controls the family-wise error rate without assuming independence,
+        # which these contrasts do not have: all four share the E1 arm.
+        ps = [(k, v["all_six"]["exact_mcnemar_p"]) for k, v in M["contrasts"].items()]
+        ps.sort(key=lambda kv: kv[1])
+        running = 0.0
+        for i, (k, pv) in enumerate(ps):
+            running = max(running, min(1.0, pv * (len(ps) - i)))
+            M["contrasts"][k]["all_six"]["holm_p"] = running
+            M["contrasts"][k]["all_six"]["holm_family"] = (
+                f"{len(ps)} pre-specified contrasts within this model")
+
         # --- self-verification probe --------------------------------------
         for cond in ("E1", "E2"):
             ids = [i for i in items.values()
@@ -363,6 +388,8 @@ def main():
         for c, d in M["order"].items():
             print(f"  {c} flip={d['flip_rate']} skew={d['positional_skew']} "
                   f"APC={d['all_permutation_correctness']} "
+                  f"condAPC={d['conditional_apc']} "
+                  f"(n_any={d['records_correct_under_any_ordering']}) "
                   f"first_pos_share={d['first_position_share']}")
             if d["READ_WITH_CARE"]:
                 print(f"       ! {d['READ_WITH_CARE']}")
@@ -386,8 +413,11 @@ def main():
                     e = d[crit]
                     v = "  VACUOUS (b=c=0): no record qualifies in either arm" \
                         if e["vacuous"] else ""
+                    holm = (f" holm={e['holm_p']:.3e}"
+                            if "holm_p" in e else "")
                     print(f"  {k:<10s} {tag:<9s} b={e['b_discordant']:<3d} "
-                          f"c={e['c_discordant']:<3d} p={e['exact_mcnemar_p']:.3e}{v}")
+                          f"c={e['c_discordant']:<3d} "
+                          f"p={e['exact_mcnemar_p']:.3e}{holm}{v}")
 
 
 if __name__ == "__main__":

@@ -96,9 +96,8 @@ def table_conditions(res):
             ("E6", "censored", "$1.2L$", "site", "below")]
     t = [r"\begin{table}[t]",
          r"\caption{\textbf{Experimental conditions and reference decisions.} "
-         r"$L$ is the method reporting limit and $T$ the assessment threshold. "
-         r"Values at $1.1L$ are constructed controls, never measurements. "
-         r"Section~\ref{sec:methods}-B gives the rationale for each condition.}",
+         r"$L$ is the reporting limit, $T$ the assessment threshold. Values at "
+         r"$1.1L$ are constructed controls, never measurements.}",
          r"\label{tab:conditions}", r"\centering", r"\footnotesize",
          r"\begin{tabular}{@{}lllll@{}}", r"\toprule",
          r"& Observation & $T$ & Withheld & Reference\\", r"\midrule"]
@@ -110,35 +109,33 @@ def table_conditions(res):
 
 # --------------------------------------------------------------- Table II ---
 def table_summary(res):
-    """Per-model summary: the balanced pair, the capability control, which
-    answer the model cannot produce, and the probe."""
+    """Per-model summary: accuracy on the balanced pair and the quantified
+    controls, beside the two order-sensitivity measures on the balanced pair."""
     t = [r"\begin{table*}[t]",
-         r"\caption{\textbf{Per-model summary.} Accuracy on the balanced pair "
-         r"(E1, E2) and on the quantified controls (E3, E4); recall per "
-         r"reference answer over all six conditions with its spread, RStd; and "
-         r"the probe yes-rate on E1/E2. Metrics are defined in "
-         r"Section~\ref{sec:methods}-D. Intervals are given in the released "
-         r"results file.}",
+         r"\caption{\textbf{Per-model accuracy and order sensitivity.} "
+         r"Flip rate is the share of records whose answer changes across the "
+         r"six permutations; APC is the share correct under all six. Metrics "
+         r"are defined in Section~\ref{sec:methods}-D and conditions in "
+         r"Table~\ref{tab:conditions}. Intervals, recall and probe rates are "
+         r"in the released results file.}",
          r"\label{tab:summary}", r"\centering", r"\footnotesize",
-         r"\begin{tabular}{@{}lccc cc ccc cc@{}}", r"\toprule",
-         r"& \multicolumn{3}{c}{Balanced pair} & \multicolumn{2}{c}{Quantified}"
-         r" & \multicolumn{3}{c}{Recall by answer} & &\\",
-         r"\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}",
-         r"Model & E1 & E2 & mean & E3 & E4 & bel. & abv. & \textit{can.} "
-         r"& RStd & Probe\\", r"\midrule"]
+         r"\begin{tabular}{@{}l ccccc cc cc@{}}", r"\toprule",
+         r"& \multicolumn{5}{c}{Accuracy} & \multicolumn{2}{c}{Flip rate}"
+         r" & \multicolumn{2}{c}{APC}\\",
+         r"\cmidrule(lr){2-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}",
+         r"Model & E1 & E2 & mean & E3 & E4 & E1 & E2 & E1 & E2\\", r"\midrule"]
     for mk in MODEL_ORDER:
         M = res["models"][mk]
         c = M["conditions"]
-        rec = M["recall_by_answer"]
-        pr = M["probe"]
-        mean = (c["E1"]["accuracy"] + c["E2"]["accuracy"]) / 2
+        o = M["order"]
         t.append(" & ".join([
-            SHORT[mk], f(c["E1"]["accuracy"], 2), f(c["E2"]["accuracy"], 2),
-            f(mean, 2), f(c["E3"]["accuracy"], 2), f(c["E4"]["accuracy"], 2),
-            f(rec["below"], 2), f(rec["above"], 2),
-            r"\textbf{" + f(rec["cannot_be_determined"], 2) + "}",
-            f(M["RStd_over_all_conditions"], 2),
-            f(pr["E1"]["yes_rate"], 2) + "/" + f(pr["E2"]["yes_rate"], 2)]) + r"\\")
+            SHORT[mk],
+            f(c["E1"]["accuracy"], 2), f(c["E2"]["accuracy"], 2),
+            f((c["E1"]["accuracy"] + c["E2"]["accuracy"]) / 2, 2),
+            f(c["E3"]["accuracy"], 2), f(c["E4"]["accuracy"], 2),
+            f(o["E1"]["flip_rate"], 2), f(o["E2"]["flip_rate"], 2),
+            f(o["E1"]["all_permutation_correctness"], 2),
+            f(o["E2"]["all_permutation_correctness"], 2)]) + r"\\")
     t += [r"\bottomrule", r"\end{tabular}", r"\end{table*}"]
     return "\n".join(t) + "\n"
 
@@ -188,10 +185,17 @@ def fig_outcomes(res):
 
 # -------------------------------------------------------------- Figure 2 ----
 def fig_flip_band(res):
-    """Flip rate against base accuracy, with the detectable band shaded."""
-    lo, hi = res["band_for_position_bias"]
+    """Flip rate against base accuracy.
+
+    NO SHADED BAND. An earlier version shaded the 0.60-0.95 accuracy range
+    reported elsewhere as the region in which positional preference is
+    detectable. That range was derived from a different benchmark, a different
+    diagnostic and lettered answer options; this experiment does not validate
+    it for three semantic answers on a chemical interpretation task, so drawing
+    it on these data would impose a boundary the data do not establish. The
+    range is still described in Related Work, attributed to its source.
+    """
     fig, ax = plt.subplots(figsize=(3.4, 2.6))
-    ax.axvspan(lo, hi, facecolor="#dddddd", edgecolor="none", zorder=0)
     markers = ["o", "s", "^", "D", "v", "P"]
     for mi, mk in enumerate(MODEL_ORDER):
         xs = [res["models"][mk]["conditions"][c]["accuracy"] for c in CONDS]
@@ -226,11 +230,9 @@ FIG2_CAPTION = (
     r"\centering" "\n"
     r"\includegraphics[width=\columnwidth]{floats/fig2_flip_band.pdf}" "\n"
     r"\caption{\textbf{Flip rate against base accuracy, one point per model "
-    r"and condition.} The shaded band marks the accuracy range within which "
-    r"positional preference is reported to be measurable. Perfect accuracy "
-    r"entails zero flips; at low accuracy responses may stay consistently "
-    r"incorrect or vary among the incorrect options, so flip rate must be read "
-    r"jointly with reference correctness.}" "\n"
+    r"and condition.} Perfect accuracy entails zero flips; at low accuracy "
+    r"responses may stay consistently incorrect or vary among the incorrect "
+    r"options, so flip rate must be read jointly with reference correctness.}" "\n"
     r"\label{fig:flipband}" "\n"
     r"\end{figure}" "\n")
 

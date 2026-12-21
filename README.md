@@ -8,6 +8,55 @@ every possible order.
 Everything here is evaluation-only. No model was trained or fine-tuned, no
 paid service was used, and no chemical measurement was made for this work.
 
+## Cite this deposit
+
+Release **v1.0.0**. Machine-readable metadata is in `CITATION.cff`; GitHub's
+"Cite this repository" button reads it.
+
+This deposit derives every measurement from a published survey, which must be
+cited independently of this deposit:
+
+> Asare, P. T., Kharel, G., Nice, M. S., Lavy, B. L., Birmingham, M., and
+> Harvey, O. R. Handling left-censored PFAS data in surface-water
+> reconnaissance: a reproducible workflow applied to ten sites in the Trinity
+> River headwaters, Texas. *PLOS Water* 5(6):e0000554, 2026.
+> doi:10.1371/journal.pwat.0000554
+
+Citing this deposit does not substitute for citing those measurements. See
+`ATTRIBUTION.md` for what is derived from them and what is not.
+
+## Verify before you trust it
+
+    sha256sum -c MANIFEST.sha256
+
+That covers the released tree and must pass with no failures. `FREEZE.sha256`
+is a separate, pre-execution attestation and is **not** expected to verify
+completely; `VERIFICATION.md` names every entry that differs and why, and
+states what was revised after the run and what was not.
+
+## Evaluate another model
+
+You do not need to reconstruct the study. `data/items.jsonl` carries all 2,496
+prompts with their identifiers, conditions, permutations and reference answers.
+Run your own model over the `prompt` field and write one JSON object per call
+to `responses_confirm.jsonl` with exactly four fields:
+
+```json
+{"model": "your-model-tag", "item_id": "00086d96dd558fbc",
+ "response": "<the raw reply text>", "transport_error": false}
+```
+
+Then `python3 build/analyze.py` produces the full set of measures for your
+model alongside the six reported here: outcome classes, cluster-corrected
+accuracy intervals, flip rate, positional skew, all-permutation correctness
+and its conditional form, and the McNemar contrasts.
+
+Two honest caveats. `build/analyze.py` reads this study's own schema; the four
+fields above are its whole input contract, but the metric functions are not
+yet packaged for reuse against an arbitrary evaluation. And `build/scorer.py`
+accepts an answer only as exact JSON, so a model that cannot emit the required
+format will score as `invalid` rather than as wrong.
+
 ## What the experiment does
 
 Fifty-two left-censored PFAS records from a published surface-water survey are
@@ -79,7 +128,10 @@ floats/     the figures and tables in the paper, and their LaTeX wrappers
 responses_confirm.jsonl   every raw reply, with per-call latency
 confirm_results.json      every derived number
 provenance_*.json         machine, model digests and protocol constants
-FREEZE.sha256             protocol freeze, with the dated deviation log
+FREEZE.sha256             protocol freeze covering the code that ran
+FREEZE-prerun.sha256      the earlier freeze, before the abandoned first launch
+MANIFEST.sha256           checksums of this release; must verify
+VERIFICATION.md           how to check both, and what differs between them
 ```
 
 ## What is deliberately not here

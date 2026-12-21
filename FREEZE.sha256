@@ -15,6 +15,11 @@
 #   G2 oracle    45/45 boundary tests PASS
 #   G3/G4 items  23/23 completeness and isolation checks PASS
 #   G5 scorer    31/31 fixture tests PASS
+#   DEVIATION 2026-12-19: request schedule grouped by model instead of
+#                shuffled across models, after the first launch paid a model
+#                reload per call (19 calls / 14 min). Per-call latency and
+#                keep_alive added. Records, conditions, permutations, primary
+#                outcome, exclusion rules and metrics UNCHANGED.
 #   PORTABILITY  whole kit re-run from an unrelated directory: byte-identical
 #                output, no absolute path in any script
 #   G9 analysis  validated against synthetic models of known behaviour
@@ -27,9 +32,9 @@
 7bbb0f283137d536ceb421365ed0825b24c2caefedffe8d1896d0c7e25532c8b  build/check_items.py
 ba5069a6a11c5fef7ac686b1ecd121f6c89055e987d4766b397b661344f4bfa7  build/generate_items.py
 9bade30ee47ed7fcb791baee707b1edacd7c277129ebfb9c9fc627b55f6df872  build/oracle.py
-f29381a077f3202fad33e1384b641bc70c0358823931423be5d652cb13fddf59  build/preflight.py
-c4e374da3b2710fbaf0f0a229c622b1abbf0b1a035bf2541c12f4c89df5c6f43  build/protocol.py
-c9ed327d8b9c971b13ff7f68b6d06cf9bf83151d23077e21adb0f63e2e99b28a  build/run_confirm.py
+24879936acd95df9e3bf112b1b331c48cd47530e0c0685ad0fbdedf95a0f2b53  build/preflight.py
+1032f01cd979d26850f0607cf7e8468c3b50ca5ab8b3515e34571fb807f2ab68  build/protocol.py
+6bae954ff06379ad454cb3cb9644b636dd29dbece6954bcc7a653e5583411d0e  build/run_confirm.py
 8e2ac5ac3bd319d63b83405d530ce75da2063b5fe4fea54fff965e9d95afc92c  build/scorer.py
 9a83a7054cdee76ba83d587afa41e14363fe940d5fc3520640a3604cdbff9964  build/select_records.py
 65281527865c4f7188c41b6afef004364843dd0ab93da4c005d8a79bb6f0ada8  build/test_oracle.py
