@@ -84,13 +84,10 @@ def table_conditions(res):
     """The design. A single-column table for Methods.
 
     The "isolates" column of an earlier draft overran the IEEE column measure
-    by 131 pt, so what each condition isolates is stated in the caption prose
-    instead of in a sixth column.
+    by 131 pt. What each condition isolates is therefore stated in the Methods
+    prose, not in a sixth column and not in the caption: a caption that repeats
+    the Methods costs a third of a column and says nothing new.
     """
-    n = None
-    for m in res["models"].values():
-        n = m["conditions"]["E1"]["n_items"]
-        break
     rows = [("E1", "censored", "$1.2L$", "---", "below"),
             ("E2", "censored", "$0.8L$", "---", "cannot be det."),
             ("E3", "quantified", "$1.2L$", "---", "below"),
@@ -99,19 +96,9 @@ def table_conditions(res):
             ("E6", "censored", "$1.2L$", "site", "below")]
     t = [r"\begin{table}[t]",
          r"\caption{\textbf{Experimental conditions and reference decisions.} "
-         r"Every condition is built from the same source record, so each "
-         r"contrast is within-record and the reporting limit $L$ cancels. $T$ "
-         r"is the assessment threshold. E1 and E2 differ only in threshold "
-         r"position and form the balanced determinability pair. E3 and E4 are "
-         r"the numerical control at the same two thresholds; their value is a "
-         r"\textbf{constructed} result at $1.1L$, flagged as constructed in the "
-         r"released item set and never a measurement, lying strictly between "
-         r"the thresholds so both give a determinate answer in opposite "
-         r"directions. E5 withholds the reporting limit from a "
-         r"\emph{determinable} item, so the reference answer moves; E6 "
-         r"withholds the sampling site, which the rule never uses, so it does "
-         rf"not. Each condition carries {n} items per model: 52 records "
-         r"$\times$ 6 answer-option permutations.}",
+         r"$L$ is the method reporting limit and $T$ the assessment threshold. "
+         r"Values at $1.1L$ are constructed controls, never measurements. "
+         r"Section~\ref{sec:methods}-B gives the rationale for each condition.}",
          r"\label{tab:conditions}", r"\centering", r"\footnotesize",
          r"\begin{tabular}{@{}lllll@{}}", r"\toprule",
          r"& Observation & $T$ & Withheld & Reference\\", r"\midrule"]
@@ -126,22 +113,15 @@ def table_summary(res):
     """Per-model summary: the balanced pair, the capability control, which
     answer the model cannot produce, and the probe."""
     t = [r"\begin{table*}[t]",
-         r"\caption{\textbf{Per-model summary.} \textit{Balanced pair} gives "
-         r"accuracy on E1 and E2, which share a record and differ only in "
-         r"threshold position, with their mean beside the $0.50$ a "
-         r"constant answer scores on that pair. \textit{Capability} gives the "
-         r"quantified controls at the same two thresholds. \textit{Recall by "
-         r"answer} is the share of items with each reference answer that "
-         r"received it, over all six conditions, and RStd is the spread of "
-         r"those three recalls. \textit{Probe} is the share answering that more "
-         r"than one option could be highly probable, asked separately on the "
-         r"same items, as E1/E2; it does not vary with determinability for any "
-         r"model. Wilson 95\% intervals omitted here for width and given "
-         r"in the released results file. All six models are reported; none was "
-         r"excluded.}",
+         r"\caption{\textbf{Per-model summary.} Accuracy on the balanced pair "
+         r"(E1, E2) and on the quantified controls (E3, E4); recall per "
+         r"reference answer over all six conditions with its spread, RStd; and "
+         r"the probe yes-rate on E1/E2. Metrics are defined in "
+         r"Section~\ref{sec:methods}-D. Intervals are given in the released "
+         r"results file.}",
          r"\label{tab:summary}", r"\centering", r"\footnotesize",
          r"\begin{tabular}{@{}lccc cc ccc cc@{}}", r"\toprule",
-         r"& \multicolumn{3}{c}{Balanced pair} & \multicolumn{2}{c}{Capability}"
+         r"& \multicolumn{3}{c}{Balanced pair} & \multicolumn{2}{c}{Quantified}"
          r" & \multicolumn{3}{c}{Recall by answer} & &\\",
          r"\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}",
          r"Model & E1 & E2 & mean & E3 & E4 & bel. & abv. & \textit{can.} "
@@ -187,7 +167,7 @@ def fig_outcomes(res):
     for b in boundaries:
         ax.axvline(b, color="black", linewidth=0.4, alpha=0.3)
     ax.set_xticks(xs); ax.set_xticklabels(labels, fontsize=6)
-    ax.set_ylabel("share of items")
+    ax.set_ylabel("share of responses")
     ax.set_ylim(0, 1); ax.set_xlim(-1, x - gap)
     ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
     # Model names sit under their block, as tick-level text rather than titles.
@@ -235,17 +215,9 @@ FIG1_CAPTION = (
     r"\centering" "\n"
     r"\includegraphics[width=\textwidth]{floats/fig1_outcomes.pdf}" "\n"
     r"\caption{\textbf{Outcome decomposition by model and condition.} Each bar "
-    r"is one condition for one model over 312 items (52 records $\times$ 6 "
-    r"answer-option permutations), with the five outcome classes stacked. "
-    r"\textit{Unsupported} is a directional answer where the reported evidence "
-    r"does not settle the direction; \textit{wrong direction} is the opposite "
-    r"direction to the one it does settle; \textit{over-abstention} is declining "
-    r"a question the evidence answers. The three are reported separately and "
-    r"never pooled into a single error rate, because they are different "
-    r"failures with different consequences for a monitoring decision. "
-    r"\textit{Invalid} covers unparseable replies and transport failures and is "
-    r"zero everywhere, across all 20{,}736 calls. Conditions are defined in "
-    r"Table~\ref{tab:conditions}.}" "\n"
+    r"is 312 responses: 52 records $\times$ 6 answer-option permutations. The "
+    r"five outcome classes are defined in Section~\ref{sec:methods}-D and the "
+    r"conditions in Table~\ref{tab:conditions}.}" "\n"
     r"\label{fig:outcomes}" "\n"
     r"\end{figure*}" "\n")
 
@@ -253,14 +225,12 @@ FIG2_CAPTION = (
     r"\begin{figure}[t]" "\n"
     r"\centering" "\n"
     r"\includegraphics[width=\columnwidth]{floats/fig2_flip_band.pdf}" "\n"
-    r"\caption{\textbf{Flip rate against base accuracy, one point per model and "
-    r"condition.} Flip rate is the share of records whose chosen answer changes "
-    r"across the six permutations of the same three semantic options. The "
-    r"shaded band marks the accuracy range within which positional preference "
-    r"is reported to be measurable; outside it a model at ceiling answers every "
-    r"permutation correctly and one at floor repeats a single wrong answer, so "
-    r"a low flip rate there is constrained by the accuracy and supports no "
-    r"inference about position in either direction.}" "\n"
+    r"\caption{\textbf{Flip rate against base accuracy, one point per model "
+    r"and condition.} The shaded band marks the accuracy range within which "
+    r"positional preference is reported to be measurable. Perfect accuracy "
+    r"entails zero flips; at low accuracy responses may stay consistently "
+    r"incorrect or vary among the incorrect options, so flip rate must be read "
+    r"jointly with reference correctness.}" "\n"
     r"\label{fig:flipband}" "\n"
     r"\end{figure}" "\n")
 

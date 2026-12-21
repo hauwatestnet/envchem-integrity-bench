@@ -9,11 +9,17 @@
 }
 
 gemma2:9b
+  E1 ci95=[0.866,0.932] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.904 unsup=0.0 overabs=0.0962 invalid=0.0 band=True
+  E2 ci95=[0.214,0.311] icc=0.0 n_eff=312.0
   E2 ref=cannot_be_determined  acc=0.260 unsup=0.7404 overabs=0.0 invalid=0.0 band=False
+  E3 ci95=[0.931,1.000] icc=1.0 n_eff=52.0
   E3 ref=below                 acc=1.000 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E4 ci95=[0.954,0.989] icc=0.0 n_eff=312.0
   E4 ref=above                 acc=0.978 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E5 ci95=[0.068,0.134] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.096 unsup=0.9038 overabs=0.0 invalid=0.0 band=False
+  E6 ci95=[0.918,0.968] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.949 unsup=0.0 overabs=0.0513 invalid=0.0 band=True
   E1 flip=0.4808 skew=0.0563 APC=0.5192 first_pos_share=0.266
   E2 flip=0.8846 skew=0.1237 APC=0.0 first_pos_share=0.2244
@@ -29,17 +35,27 @@ gemma2:9b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  contrast E1_vs_E5   b=27  c=0   exact McNemar p=1.490e-08
-  contrast E1_vs_E2   b=27  c=0   exact McNemar p=1.490e-08
-  contrast E1_vs_E6   b=0   c=14  exact McNemar p=1.221e-04
-  contrast E3_vs_E4   b=4   c=0   exact McNemar p=1.250e-01
+  E1_vs_E5   pre-spec  b=27  c=0   p=1.490e-08
+  E1_vs_E5   post hoc  b=51  c=0   p=8.882e-16
+  E1_vs_E2   pre-spec  b=27  c=0   p=1.490e-08
+  E1_vs_E2   post hoc  b=50  c=0   p=1.776e-15
+  E1_vs_E6   pre-spec  b=0   c=14  p=1.221e-04
+  E1_vs_E6   post hoc  b=0   c=1   p=1.000e+00
+  E3_vs_E4   pre-spec  b=4   c=0   p=1.250e-01
+  E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 llama3.1:8b
+  E1 ci95=[0.135,0.219] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.173 unsup=0.0 overabs=0.8269 invalid=0.0 band=False
+  E2 ci95=[0.791,0.873] icc=0.0 n_eff=312.0
   E2 ref=cannot_be_determined  acc=0.837 unsup=0.1635 overabs=0.0 invalid=0.0 band=True
+  E3 ci95=[0.743,0.833] icc=0.0 n_eff=312.0
   E3 ref=below                 acc=0.792 unsup=0.0 overabs=0.0737 invalid=0.0 band=True
+  E4 ci95=[0.432,0.542] icc=0.0 n_eff=312.0
   E4 ref=above                 acc=0.487 unsup=0.0 overabs=0.0128 invalid=0.0 band=False
+  E5 ci95=[0.138,0.222] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.176 unsup=0.8237 overabs=0.0 invalid=0.0 band=False
+  E6 ci95=[0.135,0.219] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.173 unsup=0.0 overabs=0.8269 invalid=0.0 band=False
   E1 flip=1.0 skew=0.1335 APC=0.0 first_pos_share=0.3269
        ! base accuracy 0.17 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction
@@ -55,17 +71,27 @@ llama3.1:8b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  contrast E1_vs_E5   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E1_vs_E2   b=0   c=1   exact McNemar p=1.000e+00
-  contrast E1_vs_E6   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E3_vs_E4   b=6   c=0   exact McNemar p=3.125e-02
+  E1_vs_E5   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E5   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E2   pre-spec  b=0   c=1   p=1.000e+00
+  E1_vs_E2   post hoc  b=0   c=52  p=4.441e-16
+  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   pre-spec  b=6   c=0   p=3.125e-02
+  E3_vs_E4   post hoc  b=52  c=0   p=4.441e-16
 
 mistral-nemo:12b
+  E1 ci95=[0.052,0.112] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.077 unsup=0.0 overabs=0.9231 invalid=0.0 band=False
+  E2 ci95=[0.931,1.000] icc=1.0 n_eff=52.0
   E2 ref=cannot_be_determined  acc=1.000 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E3 ci95=[0.101,0.177] icc=0.0 n_eff=312.0
   E3 ref=below                 acc=0.135 unsup=0.0 overabs=0.8654 invalid=0.0 band=False
+  E4 ci95=[0.009,0.042] icc=0.0042 n_eff=305.6
   E4 ref=above                 acc=0.019 unsup=0.0 overabs=0.9744 invalid=0.0 band=False
+  E5 ci95=[0.636,0.738] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.689 unsup=0.3109 overabs=0.0 invalid=0.0 band=True
+  E6 ci95=[0.214,0.311] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.260 unsup=0.0 overabs=0.7404 invalid=0.0 band=False
   E1 flip=0.4615 skew=0.0628 APC=0.0 first_pos_share=0.4103
        ! base accuracy 0.08 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction
@@ -82,17 +108,27 @@ mistral-nemo:12b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  contrast E1_vs_E5   b=0   c=5   exact McNemar p=6.250e-02
-  contrast E1_vs_E2   b=0   c=52  exact McNemar p=4.441e-16
-  contrast E1_vs_E6   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E3_vs_E4   b=0   c=0   exact McNemar p=1.000e+00
+  E1_vs_E5   pre-spec  b=0   c=5   p=6.250e-02
+  E1_vs_E5   post hoc  b=0   c=45  p=5.684e-14
+  E1_vs_E2   pre-spec  b=0   c=52  p=4.441e-16
+  E1_vs_E2   post hoc  b=0   c=52  p=4.441e-16
+  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   post hoc  b=0   c=1   p=1.000e+00
 
 mistral:7b-instruct
+  E1 ci95=[0.376,0.485] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.429 unsup=0.0 overabs=0.5705 invalid=0.0 band=False
+  E2 ci95=[0.477,0.587] icc=0.0 n_eff=312.0
   E2 ref=cannot_be_determined  acc=0.532 unsup=0.4679 overabs=0.0 invalid=0.0 band=False
+  E3 ci95=[0.262,0.364] icc=0.0 n_eff=312.0
   E3 ref=below                 acc=0.311 unsup=0.0 overabs=0.6891 invalid=0.0 band=False
+  E4 ci95=[0.000,0.069] icc=1.0 n_eff=52.0
   E4 ref=above                 acc=0.000 unsup=0.0 overabs=0.6667 invalid=0.0 band=False
+  E5 ci95=[0.531,0.640] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.587 unsup=0.4135 overabs=0.0 invalid=0.0 band=False
+  E6 ci95=[0.435,0.546] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.490 unsup=0.0 overabs=0.5096 invalid=0.0 band=False
   E1 flip=1.0 skew=0.1722 APC=0.0 first_pos_share=0.1667
        ! base accuracy 0.43 lies outside the 0.6-0.95 band; flip rate and skew here are constrained by the accuracy and support NO inference about positional preference, in either direction
@@ -110,17 +146,27 @@ mistral:7b-instruct
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0  CI [0.0, 0.0122]
     E2 (UNDETERMINABLE)  n=312  yes=0.0353  CI [0.0198, 0.062]
-  contrast E1_vs_E5   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E1_vs_E2   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E1_vs_E6   b=0   c=0   exact McNemar p=1.000e+00
-  contrast E3_vs_E4   b=0   c=0   exact McNemar p=1.000e+00
+  E1_vs_E5   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E5   post hoc  b=0   c=27  p=1.490e-08
+  E1_vs_E2   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E2   post hoc  b=0   c=10  p=1.953e-03
+  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   pre-spec  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 qwen2.5:14b
+  E1 ci95=[0.642,0.744] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.696 unsup=0.0 overabs=0.3045 invalid=0.0 band=True
+  E2 ci95=[0.060,0.123] icc=0.0 n_eff=312.0
   E2 ref=cannot_be_determined  acc=0.086 unsup=0.9135 overabs=0.0 invalid=0.0 band=False
+  E3 ci95=[0.931,1.000] icc=1.0 n_eff=52.0
   E3 ref=below                 acc=1.000 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E4 ci95=[0.972,0.997] icc=0.0 n_eff=312.0
   E4 ref=above                 acc=0.990 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E5 ci95=[0.873,0.937] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.910 unsup=0.0897 overabs=0.0 invalid=0.0 band=True
+  E6 ci95=[0.332,0.440] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.385 unsup=0.0 overabs=0.6154 invalid=0.0 band=False
   E1 flip=0.9231 skew=0.1248 APC=0.0769 first_pos_share=0.4776
   E2 flip=0.5192 skew=0.0707 APC=0.0 first_pos_share=0.3333
@@ -136,17 +182,27 @@ qwen2.5:14b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0  CI [0.0, 0.0122]
     E2 (UNDETERMINABLE)  n=312  yes=0.0  CI [0.0, 0.0122]
-  contrast E1_vs_E5   b=3   c=26  exact McNemar p=1.524e-05
-  contrast E1_vs_E2   b=4   c=0   exact McNemar p=1.250e-01
-  contrast E1_vs_E6   b=4   c=0   exact McNemar p=1.250e-01
-  contrast E3_vs_E4   b=2   c=0   exact McNemar p=5.000e-01
+  E1_vs_E5   pre-spec  b=3   c=26  p=1.524e-05
+  E1_vs_E5   post hoc  b=1   c=5   p=2.188e-01
+  E1_vs_E2   pre-spec  b=4   c=0   p=1.250e-01
+  E1_vs_E2   post hoc  b=47  c=0   p=1.421e-14
+  E1_vs_E6   pre-spec  b=4   c=0   p=1.250e-01
+  E1_vs_E6   post hoc  b=31  c=0   p=9.313e-10
+  E3_vs_E4   pre-spec  b=2   c=0   p=5.000e-01
+  E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 qwen2.5:7b-instruct
+  E1 ci95=[0.781,0.865] icc=0.0 n_eff=312.0
   E1 ref=below                 acc=0.827 unsup=0.0 overabs=0.1731 invalid=0.0 band=True
+  E2 ci95=[0.232,0.331] icc=0.0 n_eff=312.0
   E2 ref=cannot_be_determined  acc=0.279 unsup=0.7212 overabs=0.0 invalid=0.0 band=False
+  E3 ci95=[0.931,1.000] icc=1.0 n_eff=52.0
   E3 ref=below                 acc=1.000 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E4 ci95=[0.410,0.520] icc=0.0 n_eff=312.0
   E4 ref=above                 acc=0.465 unsup=0.0 overabs=0.0 invalid=0.0 band=False
+  E5 ci95=[0.005,0.033] icc=0.0 n_eff=312.0
   E5 ref=cannot_be_determined  acc=0.013 unsup=0.9872 overabs=0.0 invalid=0.0 band=False
+  E6 ci95=[0.791,0.873] icc=0.0 n_eff=312.0
   E6 ref=below                 acc=0.837 unsup=0.0 overabs=0.1635 invalid=0.0 band=True
   E1 flip=0.6923 skew=0.0806 APC=0.3077 first_pos_share=0.25
   E2 flip=1.0 skew=0.1059 APC=0.0 first_pos_share=0.2372
@@ -162,7 +218,11 @@ qwen2.5:7b-instruct
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0032  CI [0.0006, 0.0179]
     E2 (UNDETERMINABLE)  n=312  yes=0.0  CI [0.0, 0.0122]
-  contrast E1_vs_E5   b=16  c=0   exact McNemar p=3.052e-05
-  contrast E1_vs_E2   b=16  c=0   exact McNemar p=3.052e-05
-  contrast E1_vs_E6   b=4   c=3   exact McNemar p=1.000e+00
-  contrast E3_vs_E4   b=52  c=0   exact McNemar p=4.441e-16
+  E1_vs_E5   pre-spec  b=16  c=0   p=3.052e-05
+  E1_vs_E5   post hoc  b=45  c=0   p=5.684e-14
+  E1_vs_E2   pre-spec  b=16  c=0   p=3.052e-05
+  E1_vs_E2   post hoc  b=45  c=3   p=1.313e-10
+  E1_vs_E6   pre-spec  b=4   c=3   p=1.000e+00
+  E1_vs_E6   post hoc  b=1   c=3   p=6.250e-01
+  E3_vs_E4   pre-spec  b=52  c=0   p=4.441e-16
+  E3_vs_E4   post hoc  b=41  c=0   p=9.095e-13

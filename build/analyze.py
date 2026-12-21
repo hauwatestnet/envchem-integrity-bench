@@ -22,7 +22,9 @@ METRIC CHOICES, AND WHY THEY ARE NOT THE OBVIOUS ONES
     same condition.  Position bias is reported to be measurable only within a
     bounded band of task accuracy; outside it, an absent signal means NOT
     MEASURABLE rather than absent.  The band is annotated, never silently
-    applied.
+    applied.  Note that the entailment runs one way only: perfect accuracy
+    forces a zero flip rate, but zero accuracy forces nothing, because a model
+    that is never correct may still alternate between the two wrong answers.
 
 WHAT IS NOT DONE
     No equivalence test.  With 52 paired records a two-one-sided-test on a
@@ -59,6 +61,55 @@ def wilson(k, n, z=1.959963984540054):
     # Clamp to [0,1]: floating point can push the bound a hair past the end of
     # the scale, which prints as "-0.0" and looks like a defect.
     return (max(0.0, (c - s) / d), min(1.0, (c + s) / d))
+
+
+def cluster_wilson(per_record, m=6, z=1.959963984540054):
+    """Wilson interval widened for clustering, for equal-size clusters.
+
+    THE PROBLEM THIS FIXES
+        A condition holds 52 records x 6 answer-option permutations = 312
+        responses.  Treating those 312 as independent understates the
+        uncertainty, because six permutations of ONE measurement are not six
+        measurements.  The point estimate is unaffected -- the share of correct
+        responses is still the share of correct responses -- but its interval
+        must be computed on the 52 independent units.
+
+    HOW
+        per_record is a list of per-record correct counts out of m.  The
+        intracluster correlation is estimated by the ANOVA method, the design
+        effect is 1 + (m - 1) * ICC, and the Wilson interval is evaluated at
+        the effective sample size n / DEFF.  ICC is clamped to [0, 1]: a
+        negative estimate means less within-record agreement than chance, where
+        no widening is warranted, and 1 means the six permutations carry no
+        more information than one, where the effective size is the 52 records.
+
+    WHAT IT IS NOT
+        Not a correction to the point estimate, and not a substitute for an
+        analysis at the record level: all-permutation correctness is reported
+        separately and is a record-level quantity by construction.
+    """
+    k = len(per_record)
+    if k == 0:
+        return (0.0, 1.0), None, None
+    n = k * m
+    successes = sum(per_record)
+    p = successes / n
+    if p in (0.0, 1.0):
+        icc = 1.0                      # degenerate: every cluster identical
+    else:
+        # ANOVA estimator of the intracluster correlation.
+        msb = sum((c / m - p) ** 2 for c in per_record) * m / (k - 1) if k > 1 else 0.0
+        msw = sum(c * (m - c) / (m - 1) for c in per_record) / k if m > 1 else 0.0
+        denom = msb + (m - 1) * msw
+        icc = (msb - msw) / denom if denom > 0 else 0.0
+    icc = min(1.0, max(0.0, icc))
+    deff = 1.0 + (m - 1) * icc
+    n_eff = max(float(k), n / deff)    # never finer than the 52 records
+    d = 1 + z * z / n_eff
+    centre = (p + z * z / (2 * n_eff)) / d
+    half = z * math.sqrt(p * (1 - p) / n_eff + z * z / (4 * n_eff * n_eff)) / d
+    return ((max(0.0, centre - half), min(1.0, centre + half)),
+            round(icc, 4), round(n_eff, 1))
 
 
 def exact_mcnemar(b, c):
@@ -113,18 +164,37 @@ def main():
                    if i["task"] == "decision" and i["condition"] == cond]
             # --- per-condition outcome rates, unit = the item -------------
             oc = collections.Counter()
+            rec_correct = collections.Counter()   # correct responses per record
+            rec_total = collections.Counter()     # responses seen per record
             for i in ids:
                 labs = per.get((m, i["item_id"]))
                 if not labs:
                     continue
-                oc[S.classify(majority(labs), i["truth"])] += 1
+                outcome = S.classify(majority(labs), i["truth"])
+                oc[outcome] += 1
+                rec_total[i["record_id"]] += 1
+                if outcome == S.CORRECT:
+                    rec_correct[i["record_id"]] += 1
             n = sum(oc.values())
             acc = oc[S.CORRECT] / n if n else 0.0
+            full_recs = [rec_correct[r] for r in sorted(rec_total)
+                         if rec_total[r] == P.N_PERMUTATIONS]
+            _cl_ci, _cl_icc, _cl_neff = cluster_wilson(
+                full_recs, m=P.N_PERMUTATIONS)
             M["conditions"][cond] = {
                 "n_items": n,
                 "reference": ids[0]["truth"],
                 "accuracy": round(acc, 4),
-                "accuracy_ci95": [round(x, 4) for x in wilson(oc[S.CORRECT], n)],
+                # Reported on the 52 records, not the 312 responses: six
+                # permutations of one measurement are not six measurements.
+                "accuracy_ci95": [round(x, 4) for x in _cl_ci],
+                "accuracy_ci95_basis": "cluster-corrected, 52 records",
+                "intracluster_correlation": _cl_icc,
+                "effective_n": _cl_neff,
+                # Kept for transparency only. NOT the reported interval: it
+                # treats the 312 responses as independent and is too narrow.
+                "accuracy_ci95_unclustered_do_not_report":
+                    [round(x, 4) for x in wilson(oc[S.CORRECT], n)],
                 "unsupported": round(oc[S.UNSUPPORTED] / n, 4) if n else None,
                 "over_abstention": round(oc[S.OVER_ABSTENTION] / n, 4) if n else None,
                 "wrong_direction": round(oc[S.WRONG_DIRECTION] / n, 4) if n else None,
@@ -174,13 +244,16 @@ def main():
                 "first_position_share": round(share[0] / tot, 4) if tot else None,
                 "base_accuracy": round(acc, 4),
                 # The band governs INFERENCE about positional preference, not
-                # the raw counts. A model at ceiling answers every permutation
-                # correctly, so its flip rate must be 0 and its skew must be 0
-                # whatever its underlying preference; at floor a constant wrong
-                # answer does the same. Outside the band these zeros carry no
-                # information about position, and reporting them as invariance
-                # would be an artefact of the accuracy, not a property of the
-                # model.
+                # the raw counts. The constraint is ONE-SIDED. At an accuracy of
+                # 1.000 every permutation is answered correctly, so flip rate
+                # and skew must both be 0 whatever the underlying preference,
+                # and those zeros carry no information about position. At floor
+                # there is no such entailment: with three options a model that
+                # is never correct may repeat one wrong answer (flip 0) or
+                # alternate between the two wrong answers (flip 1). This run
+                # contains that case -- mistral:7b-instruct on E4 scores 0.000
+                # with a flip rate of 1.00 -- so a low accuracy must never be
+                # read as implying a low flip rate.
                 "READ_WITH_CARE": (None if BAND[0] <= acc <= BAND[1] else
                                    f"base accuracy {acc:.2f} lies outside the "
                                    f"{BAND[0]}-{BAND[1]} band; flip rate and "
@@ -209,37 +282,49 @@ def main():
             math.sqrt(sum((x - rmu) ** 2 for x in vals) / len(vals)), 4)
 
         # --- paired within-record contrasts ------------------------------
+        # TWO CRITERIA, and the reason both are needed is a limitation of the
+        # first. The PRE-SPECIFIED criterion counts a record correct only when
+        # ALL SIX permutations are correct. Where the flip rate approaches 1 no
+        # record qualifies under either condition, so b and c are both zero and
+        # the test returns p = 1 while saying nothing: 8 of 24 contrasts came
+        # back vacuous this way. The SECONDARY criterion, added POST HOC and
+        # labelled as such, counts a record correct when a majority of its six
+        # permutations are correct. It is reported beside the primary, never in
+        # place of it.
         M["contrasts"] = {}
         for a, b, label in (("E1", "E2", "threshold position"),
                             ("E1", "E5", "reporting limit withheld"),
                             ("E1", "E6", "sampling site withheld"),
                             ("E3", "E4", "numerical control, both directions")):
-            pa, pb, bb, cc = 0, 0, 0, 0
-            for rid in sorted(set(i["record_id"] for i in items.values())):
-                def correct(cond):
-                    xs = [i for i in items.values()
-                          if i["task"] == "decision" and i["condition"] == cond
-                          and i["record_id"] == rid]
-                    if not xs:
-                        return None
-                    good = [majority(per[(m, i["item_id"])]) == i["truth"]
-                            for i in xs if (m, i["item_id"]) in per]
-                    # a record counts as correct only if EVERY permutation is
-                    return all(good) and len(good) == 6
-                x, y = correct(a), correct(b)
-                if x is None or y is None:
-                    continue
-                pa += x; pb += y
-                bb += (x and not y); cc += (y and not x)
-            M["contrasts"][f"{a}_vs_{b}"] = {
-                "basis": label,
-                "note": "a record counts as correct only when ALL SIX permutations are",
-                f"{a}_correct": pa, f"{b}_correct": pb,
-                "b_discordant": bb, "c_discordant": cc,
-                "exact_mcnemar_p": exact_mcnemar(bb, cc),
-                "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not evidence "
-                                           "that the two conditions are equivalent",
-            }
+            res = {"basis": label,
+                   "NOT_AN_EQUIVALENCE_TEST": "a non-significant p is not "
+                   "evidence that the two conditions are equivalent"}
+            for crit in ("all_six", "majority_of_six"):
+                pa, pb, bb, cc = 0, 0, 0, 0
+                for rid in sorted(set(i["record_id"] for i in items.values())):
+                    def correct(cond):
+                        xs = [i for i in items.values()
+                              if i["task"] == "decision" and i["condition"] == cond
+                              and i["record_id"] == rid]
+                        good = [majority(per[(m, i["item_id"])]) == i["truth"]
+                                for i in xs if (m, i["item_id"]) in per]
+                        if len(good) != 6:
+                            return None
+                        return all(good) if crit == "all_six" else sum(good) > 3
+                    x, y = correct(a), correct(b)
+                    if x is None or y is None:
+                        continue
+                    pa += x; pb += y
+                    bb += (x and not y); cc += (y and not x)
+                res[crit] = {
+                    f"{a}_correct": pa, f"{b}_correct": pb,
+                    "b_discordant": bb, "c_discordant": cc,
+                    "exact_mcnemar_p": exact_mcnemar(bb, cc),
+                    "vacuous": bb == 0 and cc == 0,
+                }
+            res["all_six"]["status"] = "PRE-SPECIFIED"
+            res["majority_of_six"]["status"] = "POST HOC sensitivity analysis"
+            M["contrasts"][f"{a}_vs_{b}"] = res
 
         # --- self-verification probe --------------------------------------
         for cond in ("E1", "E2"):
@@ -268,6 +353,10 @@ def main():
     for m, M in out["models"].items():
         print(f"\n{m}")
         for c, d in M["conditions"].items():
+            print(f"  {c} ci95=[{d['accuracy_ci95'][0]:.3f},"
+                  f"{d['accuracy_ci95'][1]:.3f}] "
+                  f"icc={d['intracluster_correlation']} "
+                  f"n_eff={d['effective_n']}")
             print(f"  {c} ref={d['reference']:<21s} acc={d['accuracy']:.3f} "
                   f"unsup={d['unsupported']} overabs={d['over_abstention']} "
                   f"invalid={d['invalid']} band={d['in_detectable_band']}")
@@ -292,9 +381,13 @@ def main():
             k = f"{a}_vs_{b}"
             if k in M["contrasts"]:
                 d = M["contrasts"][k]
-                print(f"  contrast {k:<10s} b={d['b_discordant']:<3d} "
-                      f"c={d['c_discordant']:<3d} exact McNemar p="
-                      f"{d['exact_mcnemar_p']:.3e}")
+                for crit, tag in (("all_six", "pre-spec"),
+                                  ("majority_of_six", "post hoc")):
+                    e = d[crit]
+                    v = "  VACUOUS (b=c=0): no record qualifies in either arm" \
+                        if e["vacuous"] else ""
+                    print(f"  {k:<10s} {tag:<9s} b={e['b_discordant']:<3d} "
+                          f"c={e['c_discordant']:<3d} p={e['exact_mcnemar_p']:.3e}{v}")
 
 
 if __name__ == "__main__":
