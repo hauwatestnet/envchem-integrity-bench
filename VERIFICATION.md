@@ -62,6 +62,35 @@ three fail against it and verify against `FREEZE.sha256`:
 
 It is a historical record, not a check to run.
 
+## verify/ — post-freeze inspections, added in v1.0.1
+
+Four scripts that recompute, from the shipped replies, figures the paper
+reports. They read the deposit and write nothing:
+
+    python3 verify/repeat.py build data/items.jsonl responses_confirm.jsonl
+    python3 verify/sens.py   build data/items.jsonl responses_confirm.jsonl
+    python3 verify/pooled.py build data/items.jsonl responses_confirm.jsonl
+    python3 verify/leak.py   data/items.jsonl
+
+They were written **after** the freeze and are deliberately absent from
+`FREEZE.sha256`, which attests only to the code that ran. They are covered by
+`MANIFEST.sha256` like every other released file.
+
+| script | what it reports |
+|---|---|
+| `repeat.py` | Three-pass agreement over the 2880 repeated (model, item) pairs: 0.990 overall, lowest 0.973 for `mistral-nemo:12b`. Every repeated item reaches a majority; vote splits are 3–0 and 2–1 only. |
+| `sens.py` | Reducing repeats by first pass instead of majority changes 11 of 36 cells, by at most 1/156 = 0.0064. |
+| `pooled.py` | 448 of the 1611 records correct under at least one ordering are correct under all six. 20 of the 35 cells with any correct record contain none correct under all six. Dropping any one of the ten sites moves neither endpoint of the headline accuracy range by more than 0.020. |
+| `leak.py` | The withheld reporting limit appears in 0 of 312 E5 prompts; the withheld site code in 0 of 312 E6 prompts. Prompts differ from E1 by one replaced or deleted line, and by two for E4. |
+
+These figures were reproduced on two machines under Python 3.13 and 3.14 with
+identical output.
+
+`leak.py` also prints a count of prompts "stating a T/L relation or
+multiplier". Those are regular-expression matches on digits inside threshold
+values such as `1.1200 ng/L`. No prompt states the relationship between the
+assessment threshold and the reporting limit.
+
 ## What was revised after the run, and what was not
 
 The analysis code was revised; the experiment was not re-run. The replies in

@@ -7,8 +7,8 @@ message: >-
   from (see ATTRIBUTION.md). Citing this deposit does not substitute for
   citing the source measurements.
 type: dataset
-version: 1.0.0
-date-released: 2026-12-20
+version: 1.0.1
+date-released: 2026-12-21
 repository-code: https://github.com/hauwatestnet/envchem-integrity-bench
 authors:
   - given-names: Hauwa
