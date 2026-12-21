@@ -1,7 +1,7 @@
 # Verifying this deposit
 
-This deposit carries two checksum files. They answer different questions, and
-only one of them is expected to verify completely.
+This deposit carries three checksum files. They answer different questions,
+and only one of them is expected to verify completely.
 
 ## MANIFEST.sha256 — the released tree
 
@@ -11,12 +11,12 @@ Covers every file in this deposit as released. It must verify with no failures:
 
 A failure here means the download is incomplete or altered. Report it.
 
-## FREEZE.sha256 — the pre-execution protocol freeze
+## FREEZE.sha256 — the attestation covering the code that ran
 
-Written **before any Phase II inference call was made**, and reproduced here
-unaltered. It is a dated attestation of what the protocol was at the moment
-the run began, not a description of this release. Its header also carries the
-qualification gates that had passed at freeze time and the dated deviation log.
+Written **before the confirmatory run began**, and reproduced here unaltered.
+It is a dated attestation of what the protocol was when the run started, not a
+description of this release. Its header also carries the qualification gates
+that had passed and the dated deviation log.
 
 Five of its entries will **not** verify against this deposit. That is expected,
 and rewriting the freeze to make them pass would destroy the only thing the
@@ -36,11 +36,31 @@ A run therefore ends with three files that could not be read and two checksums
 that did not match, and no other failure. Anything beyond those five is not
 accounted for here and should be treated as a problem.
 
-Everything the freeze covers that **determines the experiment** still verifies:
-`oracle.py`, `scorer.py`, `protocol.py`, `select_records.py`,
-`generate_items.py`, `run_confirm.py`, their tests, the source and selected
-records, the 2,496 items, and the G1 selection, G2, G3/G4 and G5 gate results.
-No prompt, no reference decision and no stored reply was changed after the run.
+## FREEZE-prerun.sha256 — the earlier attestation, kept for the record
+
+There are two freezes because the first launch was abandoned. The protocol was
+frozen at 18:36 on 2026-12-19, the run was started, and it paid a model reload
+on nearly every call: 19 calls in 14 minutes. The schedule was changed to group
+requests by model, `keep_alive` and per-call latency logging were added, and
+the freeze was taken again at 19:02 before the real run. Records, conditions,
+permutations, the primary outcome, the exclusion rules and the metrics were
+untouched; the deviation is logged in the header of `FREEZE.sha256`.
+
+`FREEZE-prerun.sha256` is that first attestation, byte for byte. It is shipped
+so the chain is visible — protocol fixed, launch attempted, three files
+changed, protocol re-attested — rather than only its end state.
+
+**Do not expect it to verify.** It hashes the superseded versions of
+`build/protocol.py`, `build/preflight.py` and `build/run_confirm.py`, so those
+three fail against it and verify against `FREEZE.sha256`:
+
+| File | `FREEZE-prerun.sha256` (18:36) | `FREEZE.sha256` (19:02, and the file here) |
+|---|---|---|
+| `build/protocol.py` | `c4e374da…` | `1032f01c…` |
+| `build/preflight.py` | `f29381a0…` | `24879936…` |
+| `build/run_confirm.py` | `c9ed327d…` | `6bae954f…` |
+
+It is a historical record, not a check to run.
 
 ## What was revised after the run, and what was not
 
