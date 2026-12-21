@@ -14,8 +14,23 @@ authors:
   - given-names: Hauwa
     family-names: Abdulkadir
     email: HAABDULKADIR@my.lonestar.edu
-    affiliation: Department of Computer Science, Lone Star College, Conroe, Texas, USA
+    affiliation: Department of Chemistry, University of Abuja, Abuja, FCT, Nigeria
     orcid: https://orcid.org/0009-0005-7133-3237
+  - given-names: Isah
+    family-names: Mohammed
+    email: iam048@shsu.edu
+    affiliation: Department of Computer Science, Sam Houston State University, Huntsville, Texas, USA
+    orcid: https://orcid.org/0009-0008-0618-744X
+  - given-names: Aisha
+    family-names: Awal
+    email: aishaa@ibbu.edu.ng
+    affiliation: Department of Computer Science, Ibrahim Badamasi Babangida University, Lapai, Niger State, Nigeria
+    orcid: https://orcid.org/0009-0005-1118-3644
+  - given-names: Sunday Adebayo
+    family-names: Kolawole
+    email: sunday.kolawole@uniabuja.edu.ng
+    affiliation: Department of Chemistry, University of Abuja, Abuja, FCT, Nigeria
+    orcid: https://orcid.org/0000-0002-9234-5860
 abstract: >-
   Reference decisions, task set, raw model replies, analysis code and
   qualification-gate results for a controlled within-record evaluation of six

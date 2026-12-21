@@ -6,8 +6,23 @@
   "creators": [
     {
       "name": "Abdulkadir, Hauwa",
-      "affiliation": "Department of Computer Science, Lone Star College, Conroe, Texas, USA",
+      "affiliation": "Department of Chemistry, University of Abuja, Abuja, FCT, Nigeria",
       "orcid": "0009-0005-7133-3237"
+    },
+    {
+      "name": "Mohammed, Isah",
+      "affiliation": "Department of Computer Science, Sam Houston State University, Huntsville, Texas, USA",
+      "orcid": "0009-0008-0618-744X"
+    },
+    {
+      "name": "Awal, Aisha",
+      "affiliation": "Department of Computer Science, Ibrahim Badamasi Babangida University, Lapai, Niger State, Nigeria",
+      "orcid": "0009-0005-1118-3644"
+    },
+    {
+      "name": "Kolawole, Sunday Adebayo",
+      "affiliation": "Department of Chemistry, University of Abuja, Abuja, FCT, Nigeria",
+      "orcid": "0000-0002-9234-5860"
     }
   ],
   "keywords": [
