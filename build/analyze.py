@@ -294,7 +294,7 @@ def main():
 
         # --- paired within-record contrasts ------------------------------
         # TWO CRITERIA, and the reason both are needed is a limitation of the
-        # first. The PRE-SPECIFIED criterion counts a record correct only when
+        # first. The PRIMARY criterion counts a record correct only when
         # ALL SIX permutations are correct. Where the flip rate approaches 1 no
         # record qualifies under either condition, so b and c are both zero and
         # the test returns p = 1 while saying nothing: 8 of 24 contrasts came
@@ -333,11 +333,16 @@ def main():
                     "exact_mcnemar_p": exact_mcnemar(bb, cc),
                     "vacuous": bb == 0 and cc == 0,
                 }
-            res["all_six"]["status"] = "PRE-SPECIFIED"
+        # Neither criterion is pre-registered. Phase II has no pre-registration:
+        # protocol.py freezes the conditions, thresholds, models, decoding
+        # settings and repeat subset, and names no contrast, test or
+        # adjustment. These labels therefore distinguish the PRIMARY analysis
+        # from the SECONDARY one; they say nothing about when either was chosen.
+            res["all_six"]["status"] = "PRIMARY"
             res["majority_of_six"]["status"] = "POST HOC sensitivity analysis"
             M["contrasts"][f"{a}_vs_{b}"] = res
 
-        # The four pre-specified contrasts form one family per model. Reporting
+        # The four contrasts form one family per model. Reporting
         # 24 unadjusted tests across six models and calling the small ones
         # significant is the error this guards against. Holm is used because it
         # controls the family-wise error rate without assuming independence,
@@ -349,7 +354,7 @@ def main():
             running = max(running, min(1.0, pv * (len(ps) - i)))
             M["contrasts"][k]["all_six"]["holm_p"] = running
             M["contrasts"][k]["all_six"]["holm_family"] = (
-                f"{len(ps)} pre-specified contrasts within this model")
+                f"{len(ps)} contrasts within this model")
 
         # --- self-verification probe --------------------------------------
         for cond in ("E1", "E2"):
