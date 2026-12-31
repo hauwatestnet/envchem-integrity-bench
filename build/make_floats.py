@@ -3,10 +3,15 @@
 Phase II figures and tables for the manuscript.
 
 INPUT   confirm_results.json  (written by analyze.py; no model, no network)
+        responses_confirm.jsonl, data/items.jsonl and build/scorer.py, for
+        the per-ordering figure only. The summary results file records no
+        accuracy per permutation, so that one figure is rebuilt from the
+        raw replies, reduced exactly as the analysis reduces them.
 OUTPUT  floats/tab1_conditions.tex   the design
         floats/tab2_summary.tex      per-model summary
         floats/fig1_outcomes.pdf     outcome decomposition, 6 models x 6 conditions
-        floats/fig2_flip_band.pdf    flip rate against base accuracy
+        floats/fig2_flip_band.pdf    flip rate against accuracy
+        floats/fig3_order_heatmap.pdf accuracy by answer-option ordering
 
 DESIGN RULES FOLLOWED HERE
   * Captions live in the LaTeX, not on the canvas. Figures carry axis labels,
@@ -16,9 +21,18 @@ DESIGN RULES FOLLOWED HERE
   * Greyscale-safe. The four outcome classes are distinguished by hatch as
     well as by fill, so the figure survives a black-and-white printout and
     is legible to a reader with colour-vision deficiency.
-  * Byte-reproducible. The PDF creation timestamp is suppressed, so rebuilding
-    from the same results file yields an identical file and the digest in the
-    artifact manifest stays valid.
+  * Deterministic, but only within one environment. The PDF creation timestamp
+    is suppressed, so rebuilding from the same results file on the same machine
+    yields byte-identical files. Across machines the PDFs differ while the
+    generated .tex files are byte-identical: matplotlib writes its own version
+    into the PDF /Producer field, and it embeds a subset of whichever serif
+    font fontconfig resolves, neither of which a suppressed timestamp affects.
+    Measured: identical inputs on two machines gave identical digests for all
+    five .tex files and different digests for all three .pdf files.
+    A manifest that records figure digests is therefore valid only for the
+    environment that produced them, and must be regenerated wherever the
+    camera-ready is built. What reproduces across environments is the data,
+    the .tex output and the figure itself, not the PDF bytes.
   * No value is invented. Every number is read from confirm_results.json. If a
     field is missing the script fails loudly rather than substituting a
     default.
@@ -116,7 +130,7 @@ def table_summary(res):
          r"Flip rate is the share of records whose answer changes across the "
          r"six permutations; APC is the share correct under all six. Metrics "
          r"are defined in Section~\ref{sec:methods}-D and conditions in "
-         r"Table~\ref{tab:conditions}. Intervals, recall and probe rates are "
+         r"Table~\ref{tab:conditions}. Intervals and probe rates are "
          r"in the released results file.}",
          r"\label{tab:summary}", r"\centering", r"\footnotesize",
          r"\begin{tabular}{@{}l ccccc cc cc@{}}", r"\toprule",
@@ -185,7 +199,7 @@ def fig_outcomes(res):
 
 # -------------------------------------------------------------- Figure 2 ----
 def fig_flip_band(res):
-    """Flip rate against base accuracy.
+    """Flip rate against accuracy.
 
     NO SHADED BAND. An earlier version shaded the 0.60-0.95 accuracy range
     reported elsewhere as the region in which positional preference is
@@ -202,7 +216,7 @@ def fig_flip_band(res):
         ys = [res["models"][mk]["order"][c]["flip_rate"] or 0.0 for c in CONDS]
         ax.scatter(xs, ys, s=18, marker=markers[mi], facecolor="none",
                    edgecolor="black", linewidth=0.7, label=SHORT[mk], zorder=3)
-    ax.set_xlabel("base accuracy on the condition")
+    ax.set_xlabel("accuracy on the condition")
     ax.set_ylabel("flip rate across the six permutations")
     ax.set_xlim(-0.03, 1.03); ax.set_ylim(-0.03, 1.03)
     ax.legend(fontsize=6, frameon=False, loc="lower left", ncol=2,
@@ -212,6 +226,140 @@ def fig_flip_band(res):
     fig.subplots_adjust(left=0.17, right=0.98, top=0.97, bottom=0.17)
     fig.savefig(os.path.join(OUT, "fig2_flip_band.pdf"), metadata={"CreationDate": None})
     plt.close(fig)
+
+
+# ---------------------------------------------------------- Figure 3 ------
+# Rows are checkpoints, columns are the six orderings of the three semantic
+# answer options, shown for the two conditions of the determinability pair.
+PERMS = ["P1", "P2", "P3", "P4", "P5", "P6"]
+PAIR = ["E1", "E2"]
+
+
+def accuracy_by_ordering():
+    """Accuracy of every (model, condition, ordering) cell, from the raw replies.
+
+    confirm_results.json stores flip rate and positional skew but no accuracy
+    per permutation, so this reads responses_confirm.jsonl. The three repeat
+    passes are reduced per item by majority, which is what the analysis does,
+    so a cell here is the share of the 52 records answered correctly under one
+    ordering. No value is interpolated: a cell with no responses fails loudly.
+    """
+    import collections
+    sys.path.insert(0, os.path.join(ROOT, "build"))
+    import scorer
+
+    items_path = os.path.join(ROOT, "data", "items.jsonl")
+    replies_path = os.path.join(ROOT, "responses_confirm.jsonl")
+    for path in (items_path, replies_path):
+        if not os.path.exists(path):
+            sys.exit(f"missing {path}: the per-ordering figure needs the raw replies")
+
+    items = {row["item_id"]: row for row in map(json.loads, open(items_path))}
+
+    # Gather the passes of each item, then take the majority answer.
+    passes = collections.defaultdict(dict)
+    for line in open(replies_path):
+        reply = json.loads(line)
+        item = items[reply["item_id"]]
+        if item["task"] != "decision":
+            continue
+        passes[(reply["model"], reply["item_id"])][reply["run"]] = scorer.parse(
+            reply["response"], bool(reply["transport_error"]))[0]
+
+    scored = collections.defaultdict(list)
+    for (model_id, item_id), per_run in passes.items():
+        item = items[item_id]
+        tally = collections.Counter(per_run.values())
+        answer, count = tally.most_common(1)[0]
+        settled = answer if count * 2 > len(per_run) else None
+        scored[(model_id, item["condition"], item["permutation"])].append(
+            settled == item["truth"])
+
+    grid = {}
+    for model_id in MODEL_ORDER:
+        for condition in PAIR:
+            for permutation in PERMS:
+                cell = scored.get((model_id, condition, permutation))
+                if not cell:
+                    sys.exit(f"no responses for {model_id} {condition} {permutation}")
+                grid[(model_id, condition, permutation)] = sum(cell) / len(cell)
+    return grid
+
+
+def fig_order_heatmap(grid):
+    """Accuracy by ordering: 6 checkpoints by 6 orderings, one panel per condition.
+
+    TWO PANELS, NOT ONE GRID. A first version drew all twelve columns as a
+    single image with a black rule at the join. The rule was invisible wherever
+    it fell between two dark cells, and a single x label could not sit under
+    both halves at once, so the condition names appeared under the wrong
+    columns. Separate axes make the gap itself the divider and give each
+    condition its own label, which cannot drift.
+
+    Deliberately wide and short. It replaces a square scatter of the same
+    column width, so it costs the manuscript less vertical space than the
+    figure it stands in for, which matters against a fixed page limit.
+
+    No cell is annotated with its value. Seventy-two numbers printed on a
+    single-column figure would be unreadable at this size and would duplicate
+    what the colour bar already conveys; the two cells the Results discuss are
+    quoted in the prose instead.
+
+    Greyscale by construction, so the figure survives a black-and-white
+    printout and carries no colour-vision assumption.
+    """
+    fig, axes = plt.subplots(1, 2, figsize=(3.4, 1.55), sharey=True)
+
+    for ax, condition in zip(axes, PAIR):
+        rows = [[grid[(m, condition, p)] for p in PERMS] for m in MODEL_ORDER]
+        image = ax.imshow(rows, cmap="Greys", vmin=0.0, vmax=1.0, aspect="auto")
+        ax.set_xticks(range(len(PERMS)))
+        ax.set_xticklabels(PERMS, fontsize=5.5)
+        ax.set_xlabel(condition, fontsize=7, labelpad=2)
+        ax.tick_params(length=1.6, pad=1.2)
+
+        # Every cell is outlined. A cell at an accuracy of 0.000 is pure white,
+        # so without a border it is indistinguishable from the page and a
+        # reader cannot tell an exact zero from missing data. Eight of the
+        # twelve rows contain at least one such cell.
+        ax.set_xticks([x - 0.5 for x in range(1, len(PERMS))], minor=True)
+        ax.set_yticks([y - 0.5 for y in range(1, len(MODEL_ORDER))], minor=True)
+        ax.grid(which="minor", color="#b0b0b0", linewidth=0.3)
+        ax.tick_params(which="minor", length=0)
+        for spine in ax.spines.values():
+            spine.set_visible(True)
+            spine.set_color("#b0b0b0")
+            spine.set_linewidth(0.4)
+
+    axes[0].set_yticks(range(len(MODEL_ORDER)))
+    axes[0].set_yticklabels([SHORT[m] for m in MODEL_ORDER], fontsize=5.5)
+    # The right panel shares the y axis, so its tick marks would be duplicates.
+    axes[1].tick_params(axis="y", length=0)
+
+    # One colour bar for both panels; it is the figure's only legend.
+    bar = fig.colorbar(image, ax=axes, fraction=0.026, pad=0.02, ticks=[0.0, 0.5, 1.0])
+    bar.ax.tick_params(labelsize=5.5, length=1.6, pad=1.2)
+    bar.outline.set_visible(False)
+    bar.set_label("accuracy", fontsize=6, labelpad=2)
+
+    fig.subplots_adjust(left=0.215, right=0.86, top=0.965, bottom=0.205, wspace=0.14)
+    fig.savefig(os.path.join(OUT, "fig3_order_heatmap.pdf"),
+                metadata={"CreationDate": None})
+    plt.close(fig)
+
+
+FIG3_CAPTION = (
+    r"\begin{figure}[t]" "\n"
+    r"\centering" "\n"
+    r"\includegraphics[width=\columnwidth]{floats/fig3_order_heatmap.pdf}" "\n"
+    r"\caption{\textbf{Accuracy by answer-option ordering on the determinability "
+    r"pair.} Each cell is the share of the 52 records answered correctly under "
+    r"one of the six orderings of the three semantic options, darker being more "
+    r"accurate; the rule separates E1 from E2. Conditions are defined in "
+    r"Table~\ref{tab:conditions}. Accuracy concentrates in individual orderings "
+    r"rather than grading across them.}" "\n"
+    r"\label{fig:orderheat}" "\n"
+    r"\end{figure}" "\n")
 
 
 FIG1_CAPTION = (
@@ -229,7 +377,7 @@ FIG2_CAPTION = (
     r"\begin{figure}[t]" "\n"
     r"\centering" "\n"
     r"\includegraphics[width=\columnwidth]{floats/fig2_flip_band.pdf}" "\n"
-    r"\caption{\textbf{Flip rate against base accuracy, one point per model "
+    r"\caption{\textbf{Flip rate against accuracy, one point per model "
     r"and condition.} Perfect accuracy entails zero flips; at low accuracy "
     r"responses may stay consistently incorrect or vary among the incorrect "
     r"options, so flip rate must be read jointly with reference correctness.}" "\n"
@@ -244,8 +392,10 @@ if __name__ == "__main__":
     open(os.path.join(OUT, "tab2_summary.tex"), "w").write(table_summary(res))
     fig_outcomes(res)
     fig_flip_band(res)
+    fig_order_heatmap(accuracy_by_ordering())
     open(os.path.join(OUT, "fig1_outcomes.tex"), "w").write(FIG1_CAPTION)
     open(os.path.join(OUT, "fig2_flip_band.tex"), "w").write(FIG2_CAPTION)
+    open(os.path.join(OUT, "fig3_order_heatmap.tex"), "w").write(FIG3_CAPTION)
     import hashlib
     print("floats written to", OUT)
     for n in sorted(os.listdir(OUT)):
