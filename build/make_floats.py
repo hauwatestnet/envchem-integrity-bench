@@ -128,7 +128,8 @@ def table_summary(res):
     t = [r"\begin{table*}[t]",
          r"\caption{\textbf{Per-model accuracy and order sensitivity.} "
          r"Flip rate is the share of records whose answer changes across the "
-         r"six permutations; APC is the share correct under all six. Metrics "
+         r"six permutations; APC is the share correct under all six; mean is "
+         r"the mean of E1 and E2. Metrics "
          r"are defined in Section~\ref{sec:methods}-D and conditions in "
          r"Table~\ref{tab:conditions}. Intervals and probe rates are "
          r"in the released results file.}",
@@ -355,7 +356,7 @@ FIG3_CAPTION = (
     r"\caption{\textbf{Accuracy by answer-option ordering on the determinability "
     r"pair.} Each cell is the share of the 52 records answered correctly under "
     r"one of the six orderings of the three semantic options, darker being more "
-    r"accurate; the rule separates E1 from E2. Conditions are defined in "
+    r"accurate. The left panel is E1 and the right E2, defined in "
     r"Table~\ref{tab:conditions}. Accuracy concentrates in individual orderings "
     r"rather than grading across them.}" "\n"
     r"\label{fig:orderheat}" "\n"
