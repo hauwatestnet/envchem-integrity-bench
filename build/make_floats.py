@@ -129,7 +129,7 @@ def table_summary(res):
          r"\caption{\textbf{Per-model accuracy and order sensitivity.} "
          r"Flip rate is the share of records whose answer changes across the "
          r"six permutations; APC is the share correct under all six; mean is "
-         r"the mean of E1 and E2. Metrics "
+         r"the mean of E1 and E2, computed before rounding. Metrics "
          r"are defined in Section~\ref{sec:methods}-D and conditions in "
          r"Table~\ref{tab:conditions}. Intervals and probe rates are "
          r"in the released results file.}",
