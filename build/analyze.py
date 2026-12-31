@@ -413,7 +413,7 @@ def main():
             k = f"{a}_vs_{b}"
             if k in M["contrasts"]:
                 d = M["contrasts"][k]
-                for crit, tag in (("all_six", "pre-spec"),
+                for crit, tag in (("all_six", "primary"),
                                   ("majority_of_six", "post hoc")):
                     e = d[crit]
                     v = "  VACUOUS (b=c=0): no record qualifies in either arm" \

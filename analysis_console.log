@@ -35,13 +35,13 @@ gemma2:9b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  E1_vs_E5   pre-spec  b=27  c=0   p=1.490e-08 holm=5.960e-08
+  E1_vs_E5   primary   b=27  c=0   p=1.490e-08 holm=5.960e-08
   E1_vs_E5   post hoc  b=51  c=0   p=8.882e-16
-  E1_vs_E2   pre-spec  b=27  c=0   p=1.490e-08 holm=5.960e-08
+  E1_vs_E2   primary   b=27  c=0   p=1.490e-08 holm=5.960e-08
   E1_vs_E2   post hoc  b=50  c=0   p=1.776e-15
-  E1_vs_E6   pre-spec  b=0   c=14  p=1.221e-04 holm=2.441e-04
+  E1_vs_E6   primary   b=0   c=14  p=1.221e-04 holm=2.441e-04
   E1_vs_E6   post hoc  b=0   c=1   p=1.000e+00
-  E3_vs_E4   pre-spec  b=4   c=0   p=1.250e-01 holm=1.250e-01
+  E3_vs_E4   primary   b=4   c=0   p=1.250e-01 holm=1.250e-01
   E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 llama3.1:8b
@@ -71,13 +71,13 @@ llama3.1:8b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  E1_vs_E5   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E5   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E5   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
-  E1_vs_E2   pre-spec  b=0   c=1   p=1.000e+00 holm=1.000e+00
+  E1_vs_E2   primary   b=0   c=1   p=1.000e+00 holm=1.000e+00
   E1_vs_E2   post hoc  b=0   c=52  p=4.441e-16
-  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
-  E3_vs_E4   pre-spec  b=6   c=0   p=3.125e-02 holm=1.250e-01
+  E3_vs_E4   primary   b=6   c=0   p=3.125e-02 holm=1.250e-01
   E3_vs_E4   post hoc  b=52  c=0   p=4.441e-16
 
 mistral-nemo:12b
@@ -108,13 +108,13 @@ mistral-nemo:12b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=1.0  CI [0.9878, 1.0]
     E2 (UNDETERMINABLE)  n=312  yes=1.0  CI [0.9878, 1.0]
-  E1_vs_E5   pre-spec  b=0   c=5   p=6.250e-02 holm=1.875e-01
+  E1_vs_E5   primary   b=0   c=5   p=6.250e-02 holm=1.875e-01
   E1_vs_E5   post hoc  b=0   c=45  p=5.684e-14
-  E1_vs_E2   pre-spec  b=0   c=52  p=4.441e-16 holm=1.776e-15
+  E1_vs_E2   primary   b=0   c=52  p=4.441e-16 holm=1.776e-15
   E1_vs_E2   post hoc  b=0   c=52  p=4.441e-16
-  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
-  E3_vs_E4   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E3_vs_E4   post hoc  b=0   c=1   p=1.000e+00
 
 mistral:7b-instruct
@@ -146,13 +146,13 @@ mistral:7b-instruct
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0  CI [0.0, 0.0122]
     E2 (UNDETERMINABLE)  n=312  yes=0.0353  CI [0.0198, 0.062]
-  E1_vs_E5   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E5   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E5   post hoc  b=0   c=27  p=1.490e-08
-  E1_vs_E2   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E2   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E2   post hoc  b=0   c=10  p=1.953e-03
-  E1_vs_E6   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E1_vs_E6   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E1_vs_E6   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
-  E3_vs_E4   pre-spec  b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
+  E3_vs_E4   primary   b=0   c=0   p=1.000e+00 holm=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
   E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 qwen2.5:14b
@@ -182,13 +182,13 @@ qwen2.5:14b
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0  CI [0.0, 0.0122]
     E2 (UNDETERMINABLE)  n=312  yes=0.0  CI [0.0, 0.0122]
-  E1_vs_E5   pre-spec  b=3   c=26  p=1.524e-05 holm=6.095e-05
+  E1_vs_E5   primary   b=3   c=26  p=1.524e-05 holm=6.095e-05
   E1_vs_E5   post hoc  b=1   c=5   p=2.188e-01
-  E1_vs_E2   pre-spec  b=4   c=0   p=1.250e-01 holm=3.750e-01
+  E1_vs_E2   primary   b=4   c=0   p=1.250e-01 holm=3.750e-01
   E1_vs_E2   post hoc  b=47  c=0   p=1.421e-14
-  E1_vs_E6   pre-spec  b=4   c=0   p=1.250e-01 holm=3.750e-01
+  E1_vs_E6   primary   b=4   c=0   p=1.250e-01 holm=3.750e-01
   E1_vs_E6   post hoc  b=31  c=0   p=9.313e-10
-  E3_vs_E4   pre-spec  b=2   c=0   p=5.000e-01 holm=5.000e-01
+  E3_vs_E4   primary   b=2   c=0   p=5.000e-01 holm=5.000e-01
   E3_vs_E4   post hoc  b=0   c=0   p=1.000e+00  VACUOUS (b=c=0): no record qualifies in either arm
 
 qwen2.5:7b-instruct
@@ -218,11 +218,11 @@ qwen2.5:7b-instruct
   self-verification probe, share answering "more than one option could be highly probable":
     E1 (determinable)  n=312  yes=0.0032  CI [0.0006, 0.0179]
     E2 (UNDETERMINABLE)  n=312  yes=0.0  CI [0.0, 0.0122]
-  E1_vs_E5   pre-spec  b=16  c=0   p=3.052e-05 holm=9.155e-05
+  E1_vs_E5   primary   b=16  c=0   p=3.052e-05 holm=9.155e-05
   E1_vs_E5   post hoc  b=45  c=0   p=5.684e-14
-  E1_vs_E2   pre-spec  b=16  c=0   p=3.052e-05 holm=9.155e-05
+  E1_vs_E2   primary   b=16  c=0   p=3.052e-05 holm=9.155e-05
   E1_vs_E2   post hoc  b=45  c=3   p=1.313e-10
-  E1_vs_E6   pre-spec  b=4   c=3   p=1.000e+00 holm=1.000e+00
+  E1_vs_E6   primary   b=4   c=3   p=1.000e+00 holm=1.000e+00
   E1_vs_E6   post hoc  b=1   c=3   p=6.250e-01
-  E3_vs_E4   pre-spec  b=52  c=0   p=4.441e-16 holm=1.776e-15
+  E3_vs_E4   primary   b=52  c=0   p=4.441e-16 holm=1.776e-15
   E3_vs_E4   post hoc  b=41  c=0   p=9.095e-13
